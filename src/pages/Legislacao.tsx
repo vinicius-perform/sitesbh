@@ -1,0 +1,80 @@
+import { PageLayout, PageHeader } from "@/components/layout/PageLayout";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { FileText } from "lucide-react";
+
+const docs = [
+  { title: "Resolução CFM nº 2.217/2018", desc: "Código de Ética Médica vigente." },
+  { title: "Resolução CFM nº 2.219/2018", desc: "Diretrizes para procedimentos estéticos." },
+  { title: "Parecer CFM sobre Harmonização", desc: "Atribuição médica e responsabilidade técnica." },
+  { title: "Código de Conduta SBH", desc: "Compromissos éticos dos associados." },
+];
+
+const faqs = [
+  {
+    q: "Quem pode realizar harmonização médica no Brasil?",
+    a: "A harmonização é ato médico e deve ser realizada exclusivamente por profissionais com CRM ativo, conforme determinações do CFM.",
+  },
+  {
+    q: "Posso utilizar PMMA na minha prática?",
+    a: "Sim, dentro dos parâmetros aprovados pela ANVISA e seguindo protocolos de segurança baseados em evidências.",
+  },
+  {
+    q: "Quais são as obrigações éticas do associado SBH?",
+    a: "Atuar com transparência, manter educação continuada, respeitar o código de ética e priorizar a segurança do paciente.",
+  },
+];
+
+const Legislacao = () => (
+  <PageLayout>
+    <PageHeader
+      eyebrow="Legislação & Ética"
+      title="Prática segura, ética e em conformidade"
+      description="Os documentos e diretrizes que orientam a atuação do médico harmonizador."
+    />
+    <section className="py-20">
+      <div className="container grid lg:grid-cols-2 gap-12">
+        <div>
+          <h2 className="font-serif text-3xl text-primary mb-8">Documentos oficiais</h2>
+          <div className="space-y-4">
+            {docs.map((d) => (
+              <a
+                key={d.title}
+                href="#"
+                className="flex items-start gap-4 p-5 rounded-xl border border-border bg-card hover:border-accent/40 hover:shadow-card-soft transition-smooth"
+              >
+                <div className="h-10 w-10 rounded-lg bg-secondary flex items-center justify-center flex-shrink-0">
+                  <FileText className="h-5 w-5 text-primary" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-primary">{d.title}</h3>
+                  <p className="text-sm text-muted-foreground">{d.desc}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2 className="font-serif text-3xl text-primary mb-8">Perguntas frequentes</h2>
+          <Accordion type="single" collapsible className="space-y-3">
+            {faqs.map((f, i) => (
+              <AccordionItem key={i} value={`item-${i}`} className="rounded-xl border border-border bg-card px-5">
+                <AccordionTrigger className="text-left font-medium text-primary hover:no-underline">
+                  {f.q}
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">{f.a}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
+      </div>
+    </section>
+  </PageLayout>
+);
+
+export default Legislacao;
