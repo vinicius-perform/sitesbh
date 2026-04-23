@@ -1,0 +1,93 @@
+import { PageLayout, PageHeader } from "@/components/layout/PageLayout";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { Button } from "@/components/ui/button";
+import { Check } from "lucide-react";
+import { toast } from "sonner";
+
+const perks = [
+  "Selo oficial de associado SBH",
+  "Acesso ao clube de benefícios premium",
+  "Cursos, fellowships e congressos exclusivos",
+  "Suporte jurídico e ético contínuo",
+  "Networking nacional e internacional",
+  "Diretório público de médicos certificados",
+];
+
+const SejaAssociado = () => {
+  const onSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    toast.success("Solicitação enviada! Entraremos em contato em breve.");
+  };
+
+  return (
+    <PageLayout>
+      <PageHeader
+        eyebrow="Associe-se"
+        title="Eleve sua carreira ao próximo nível"
+        description="Junte-se à comunidade médica que está moldando o futuro da harmonização no Brasil."
+      />
+      <section className="py-20">
+        <div className="container grid lg:grid-cols-2 gap-12">
+          <div>
+            <h2 className="font-serif text-3xl text-primary mb-6">O que você recebe</h2>
+            <ul className="space-y-4">
+              {perks.map((p) => (
+                <li key={p} className="flex items-start gap-3">
+                  <span className="h-6 w-6 rounded-full bg-gold flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <Check className="h-3.5 w-3.5 text-accent-foreground" />
+                  </span>
+                  <span className="text-foreground/80">{p}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-10 p-6 rounded-2xl bg-secondary/50 border border-border">
+              <p className="text-sm text-muted-foreground">
+                Aprovação sujeita à validação do CRM ativo e adesão ao código de ética da SBH.
+              </p>
+            </div>
+          </div>
+
+          <form onSubmit={onSubmit} className="rounded-2xl bg-card border border-border p-8 shadow-elegant space-y-5">
+            <h3 className="font-serif text-2xl text-primary">Formulário de associação</h3>
+            <div className="grid sm:grid-cols-2 gap-4">
+              <div>
+                <Label htmlFor="name">Nome completo</Label>
+                <Input id="name" required />
+              </div>
+              <div>
+                <Label htmlFor="crm">CRM</Label>
+                <Input id="crm" required />
+              </div>
+            </div>
+            <div>
+              <Label htmlFor="email">E-mail profissional</Label>
+              <Input id="email" type="email" required />
+            </div>
+            <div className="grid sm:grid-cols-2 gap-4">
+              <div>
+                <Label htmlFor="phone">Telefone</Label>
+                <Input id="phone" required />
+              </div>
+              <div>
+                <Label htmlFor="city">Cidade / UF</Label>
+                <Input id="city" required />
+              </div>
+            </div>
+            <div>
+              <Label htmlFor="msg">Conte-nos sobre sua atuação</Label>
+              <Textarea id="msg" rows={4} />
+            </div>
+            <Button type="submit" variant="hero" size="lg" className="w-full">
+              Enviar solicitação
+            </Button>
+          </form>
+        </div>
+      </section>
+    </PageLayout>
+  );
+};
+
+export default SejaAssociado;
