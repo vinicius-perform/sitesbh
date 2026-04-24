@@ -5,6 +5,7 @@ import { Transformation } from "@/components/sections/Transformation";
 import { Benefits } from "@/components/sections/Benefits";
 import { Club } from "@/components/sections/Club";
 import { Events } from "@/components/sections/Events";
+import { MemberArea } from "@/components/sections/MemberArea";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 
 const Index = () => (
@@ -14,6 +15,7 @@ const Index = () => (
     <Transformation />
     <Benefits />
     <Club />
+    <MemberArea />
     <Events />
     <FinalCTA />
   </PageLayout>
