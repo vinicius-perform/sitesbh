@@ -37,7 +37,7 @@ export const Navbar = () => {
         </div>
       </div>
       <div className="bg-background/95 backdrop-blur border-b border-border">
-        <div className="container flex h-20 items-center justify-between">
+        <div className="container flex h-24 md:h-28 items-center justify-between">
           <Logo />
           <nav className="hidden lg:flex items-center gap-1">
             {mainLinks.map((link) => (
