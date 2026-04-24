@@ -8,51 +8,61 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Premium medical palette - light */
-    --background: 40 30% 98%;
-    --foreground: 155 45% 10%;
+    /* SBH brand palette — green-only system */
+    /* Chinese White #D6F2DB as soft background */
+    --background: 134 47% 96%;
+    --foreground: 161 56% 7%;   /* Chinese Black #081C15 */
 
     --card: 0 0% 100%;
-    --card-foreground: 155 45% 10%;
+    --card-foreground: 161 56% 7%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 155 45% 10%;
+    --popover-foreground: 161 56% 7%;
 
-    /* Deep emerald green */
-    --primary: 155 55% 14%;
-    --primary-foreground: 40 30% 98%;
-    --primary-soft: 155 35% 22%;
-    --primary-glow: 150 45% 30%;
+    /* Primary: Chinese Black #081C15 (deep forest) */
+    --primary: 161 56% 7%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 162 65% 9%;     /* Pantone 6145 #092F25 */
+    --primary-glow: 145 35% 35%;    /* Deep Aquamarine balanced */
 
-    --secondary: 150 20% 95%;
-    --secondary-foreground: 155 45% 14%;
+    /* Secondary: Chinese White */
+    --secondary: 134 47% 90%;
+    --secondary-foreground: 161 56% 7%;
 
-    --muted: 150 15% 95%;
-    --muted-foreground: 155 12% 40%;
+    --muted: 134 30% 93%;
+    --muted-foreground: 154 18% 32%;
 
-    /* Gold accent */
-    --accent: 42 65% 52%;
-    --accent-foreground: 155 55% 10%;
-    --accent-soft: 42 75% 65%;
+    /* Accent: Turquoise Green #94D4B1 (Pantone 352C) */
+    --accent: 144 44% 71%;
+    --accent-foreground: 161 56% 7%;
+    --accent-soft: 144 50% 82%;
+
+    /* Brand greens (named tokens) */
+    --brand-deep: 161 56% 7%;        /* Chinese Black */
+    --brand-aqua: 145 35% 39%;       /* Deep Aquamarine */
+    --brand-feldgrau: 144 20% 34%;   /* Feldgrau */
+    --brand-turquoise: 144 44% 71%;  /* Turquoise Green */
+    --brand-mist: 134 47% 86%;       /* Chinese White */
 
     --destructive: 0 72% 50%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 150 15% 88%;
-    --input: 150 15% 88%;
-    --ring: 155 55% 14%;
+    --border: 144 20% 86%;
+    --input: 144 20% 86%;
+    --ring: 161 56% 7%;
 
     --radius: 0.75rem;
 
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(155 55% 8%) 0%, hsl(155 50% 14%) 50%, hsl(150 45% 18%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(42 75% 60%), hsl(38 70% 48%));
-    --gradient-subtle: linear-gradient(180deg, hsl(40 30% 98%), hsl(150 20% 95%));
+    /* Gradients — green ecosystem only */
+    --gradient-hero: linear-gradient(135deg, hsl(161 56% 7%) 0%, hsl(162 65% 9%) 55%, hsl(145 35% 18%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(144 44% 71%), hsl(145 35% 45%));
+    --gradient-mist: linear-gradient(135deg, hsl(134 47% 92%), hsl(144 44% 82%));
+    --gradient-subtle: linear-gradient(180deg, hsl(134 47% 97%), hsl(134 47% 92%));
 
     /* Shadows */
-    --shadow-elegant: 0 20px 60px -20px hsl(155 55% 14% / 0.25);
-    --shadow-card: 0 4px 20px -4px hsl(155 30% 14% / 0.08);
-    --shadow-gold: 0 10px 40px -10px hsl(42 65% 52% / 0.4);
+    --shadow-elegant: 0 24px 60px -20px hsl(161 56% 7% / 0.28);
+    --shadow-card: 0 4px 20px -4px hsl(161 40% 12% / 0.08);
+    --shadow-gold: 0 12px 40px -10px hsl(144 44% 45% / 0.45);
 
     /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
