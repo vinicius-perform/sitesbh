@@ -15,7 +15,7 @@ export const Hero = () => {
             <Sparkles className="h-3.5 w-3.5" /> Excelência Médica
           </div>
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1]">
-            Torne-se referência em <span className="text-gradient-gold">harmonização</span> e acelere sua carreira médica
+            Torne-se referência em <span className="text-accent">harmonização</span> e acelere sua carreira médica
           </h1>
           <p className="text-lg text-primary-foreground/80 max-w-xl leading-relaxed">
             A SBH reúne médicos comprometidos com a ciência e a ética, oferecendo qualificação avançada, networking de alto nível e protagonismo na harmonização médica.
@@ -49,7 +49,7 @@ export const Hero = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent" />
 
-            <div className="absolute bottom-6 left-6 right-6 backdrop-blur-md bg-primary/40 border border-accent/20 rounded-2xl p-5">
+            <div className="absolute bottom-6 left-6 right-6 backdrop-blur-md bg-primary/50 border border-accent/30 rounded-2xl p-5">
               <div className="flex items-center gap-3">
                 <div className="h-10 w-10 rounded-full bg-accent flex items-center justify-center">
                   <Sparkles className="h-5 w-5 text-accent-foreground" />
