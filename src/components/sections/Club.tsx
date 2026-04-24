@@ -20,7 +20,7 @@ export const Club = () => (
           <Crown className="h-3.5 w-3.5" /> Exclusivo para Associados
         </div>
         <h2 className="font-serif text-3xl md:text-5xl font-bold">
-          Clube de Benefícios <span className="text-gradient-gold">SBH</span>
+          Clube de Benefícios <span className="text-accent">SBH</span>
         </h2>
         <p className="mt-5 text-primary-foreground/75 text-lg">
           Um ecossistema premium que fortalece sua carreira médica e amplia oportunidades de crescimento.

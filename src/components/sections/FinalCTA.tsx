@@ -11,7 +11,7 @@ export const FinalCTA = () => (
         <div className="relative max-w-2xl">
           <p className="text-accent text-sm uppercase tracking-[0.3em] mb-4">Sua nova fase começa agora</p>
           <h2 className="font-serif text-3xl md:text-5xl font-bold leading-tight">
-            Faça parte da sociedade que defende o <span className="text-gradient-gold">protagonismo médico</span> na estética avançada
+            Faça parte da sociedade que defende o <span className="text-accent">protagonismo médico</span> na estética avançada
           </h2>
           <p className="mt-6 text-primary-foreground/80 text-lg">
             Junte-se a centenas de profissionais que já elevaram sua prática com a SBH.
