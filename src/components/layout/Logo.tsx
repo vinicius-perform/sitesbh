@@ -11,7 +11,7 @@ export const Logo = ({ variant = "dark" }: { variant?: "dark" | "light" }) => {
         alt="SBH"
         width={160}
         height={48}
-        className="h-10 md:h-11 w-auto object-contain transition-smooth group-hover:opacity-90"
+        className="h-14 md:h-16 w-auto object-contain transition-smooth group-hover:opacity-90"
       />
       <span
         className={`hidden sm:block text-[10px] uppercase tracking-[0.25em] border-l pl-3 ml-1 leading-tight ${
