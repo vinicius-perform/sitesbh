@@ -42,6 +42,13 @@ export default {
           foreground: "hsl(var(--accent-foreground))",
           soft: "hsl(var(--accent-soft))",
         },
+        brand: {
+          deep: "hsl(var(--brand-deep))",
+          aqua: "hsl(var(--brand-aqua))",
+          feldgrau: "hsl(var(--brand-feldgrau))",
+          turquoise: "hsl(var(--brand-turquoise))",
+          mist: "hsl(var(--brand-mist))",
+        },
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
