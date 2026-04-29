@@ -40,7 +40,7 @@ export const Navbar = () => {
     <header className="fixed top-0 z-50 w-full px-3 pt-3">
       <div className={`mx-auto max-w-[1480px] rounded-full border transition-smooth ${scrolled || open ? "border-primary-foreground/10 bg-primary/88 shadow-elegant backdrop-blur-xl" : "border-primary-foreground/10 bg-primary-foreground/[0.035] backdrop-blur-md"}`}>
         <div className="container flex h-20 items-center justify-between">
-          <Logo />
+          <Logo variant="light" />
           <nav className="hidden lg:flex items-center gap-1">
             {mainLinks.map((link) => (
               <NavLink
