@@ -81,8 +81,8 @@ export const MemberArea = () => (
               <div className="absolute top-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/70 text-primary-foreground text-[10px]">
                 <BellRing className="h-3 w-3 text-accent" /> 248 assistindo
               </div>
-              <div className="h-16 w-16 rounded-full bg-accent flex items-center justify-center shadow-gold">
-                <PlayCircle className="h-8 w-8 text-accent-foreground" strokeWidth={1.5} />
+              <div className="relative z-20 h-20 w-20 rounded-full bg-accent/95 flex items-center justify-center shadow-gold ring-8 ring-primary-foreground/15 backdrop-blur-sm hover:scale-105 transition-smooth">
+                <PlayCircle className="h-10 w-10 text-accent-foreground" strokeWidth={1.5} />
               </div>
             </div>
             <div className="p-5">
