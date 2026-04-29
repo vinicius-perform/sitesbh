@@ -33,7 +33,7 @@ export const Transformation = () => (
           <div className="relative">
           <p className="text-xs uppercase tracking-widest text-accent mb-4">Depois</p>
           <h3 className="font-serif text-3xl mb-6">Médico de referência</h3>
-          <ul className="space-y-4 text-primary-foreground/82">
+          <ul className="space-y-4 text-primary-foreground/80">
             <li>✓ Protocolos científicos exclusivos</li>
             <li>✓ Selo SBH de credibilidade</li>
             <li>✓ Suporte jurídico e ético contínuo</li>
