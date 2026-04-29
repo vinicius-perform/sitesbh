@@ -57,7 +57,7 @@ export const Hero = () => {
             <div className="space-y-4">
               {trustItems.map((item) => (
                 <div key={item.title} className="flex gap-4 rounded-2xl border border-primary-foreground/10 bg-primary-foreground/[0.045] p-4 hover:bg-primary-foreground/[0.08] transition-smooth">
-                  <div className="h-11 w-11 rounded-xl bg-accent/12 flex items-center justify-center shrink-0">
+                  <div className="h-11 w-11 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
                     <item.icon className="h-5 w-5 text-accent" />
                   </div>
                   <div>
