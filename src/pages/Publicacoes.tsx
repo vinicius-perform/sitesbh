@@ -15,17 +15,17 @@ const Publicacoes = () => (
       title="Publicações e estudos científicos"
       description="Conteúdo curado por especialistas para impulsionar sua prática médica."
     />
-    <section className="py-20">
+    <section className="py-20 bg-mist text-secondary-foreground">
       <div className="container grid md:grid-cols-2 gap-6">
         {articles.map((a) => (
-          <article key={a.title} className="group rounded-2xl bg-card border border-border p-7 shadow-card-soft hover:shadow-elegant hover:-translate-y-1 transition-smooth">
-            <div className="flex items-center gap-3 text-xs text-muted-foreground mb-4">
+          <article key={a.title} className="group rounded-[1.5rem] bg-white/75 border border-secondary-foreground/10 p-7 shadow-card-soft hover:shadow-elegant hover:-translate-y-1 transition-smooth">
+            <div className="flex items-center gap-3 text-xs text-secondary-foreground/55 mb-4">
               <span className="px-3 py-1 rounded-full bg-accent/10 text-accent font-medium">{a.tag}</span>
               <span>{a.date}</span>
             </div>
-            <h3 className="font-serif text-2xl text-primary mb-3">{a.title}</h3>
-            <p className="text-muted-foreground mb-5">{a.excerpt}</p>
-            <a href="#" className="inline-flex items-center text-sm font-medium text-primary group-hover:text-accent transition-smooth">
+            <h3 className="font-serif text-2xl text-secondary-foreground mb-3">{a.title}</h3>
+            <p className="text-secondary-foreground/65 mb-5">{a.excerpt}</p>
+            <a href="#" className="inline-flex items-center text-sm font-medium text-secondary-foreground group-hover:text-brand-aqua transition-smooth">
               Ler artigo <ArrowRight className="h-4 w-4 ml-1" />
             </a>
           </article>

@@ -16,18 +16,18 @@ const Eventos = () => (
       title="Eventos que transformam carreiras"
       description="Congressos, workshops e fellowships organizados ou chancelados pela SBH."
     />
-    <section className="py-20">
+    <section className="py-20 bg-mist text-secondary-foreground">
       <div className="container space-y-6">
         {events.map((e) => (
-          <article key={e.title} className="rounded-2xl bg-card border border-border p-7 md:p-9 shadow-card-soft hover:shadow-elegant transition-smooth grid md:grid-cols-[180px_1fr_auto] gap-6 items-center">
+          <article key={e.title} className="rounded-[1.5rem] bg-white/75 border border-secondary-foreground/10 p-7 md:p-9 shadow-card-soft hover:shadow-elegant transition-smooth grid md:grid-cols-[180px_1fr_auto] gap-6 items-center">
             <div className="flex md:flex-col items-center md:items-start gap-3 md:gap-1">
               <Calendar className="h-5 w-5 text-accent" />
-              <p className="font-serif text-2xl text-primary">{e.date}</p>
+              <p className="font-serif text-2xl text-secondary-foreground">{e.date}</p>
             </div>
             <div>
-              <h3 className="font-serif text-2xl text-primary mb-2">{e.title}</h3>
-              <p className="text-muted-foreground mb-3">{e.desc}</p>
-              <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
+              <h3 className="font-serif text-2xl text-secondary-foreground mb-2">{e.title}</h3>
+              <p className="text-secondary-foreground/65 mb-3">{e.desc}</p>
+              <div className="flex flex-wrap gap-4 text-sm text-secondary-foreground/65">
                 <span className="flex items-center gap-1"><MapPin className="h-4 w-4" /> {e.city}</span>
                 <span className="flex items-center gap-1"><Users className="h-4 w-4" /> {e.attendees}</span>
               </div>

@@ -12,14 +12,15 @@ const items = [
 ];
 
 export const Club = () => (
-  <section className="py-20 md:py-28 bg-hero text-primary-foreground relative overflow-hidden">
-    <div className="absolute inset-0 opacity-25 bg-[radial-gradient(circle_at_70%_30%,hsl(var(--accent)/0.4),transparent_50%)]" />
+  <section className="py-24 md:py-32 bg-primary-soft text-primary-foreground relative overflow-hidden">
+    <div className="absolute inset-0 opacity-60 bg-[radial-gradient(circle_at_70%_30%,hsl(var(--luxury)/0.18),transparent_42%)]" />
+    <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--primary-foreground)/0.035)_1px,transparent_1px)] bg-[size:92px_92px]" />
     <div className="container relative">
-      <div className="text-center max-w-2xl mx-auto mb-16">
+      <div className="text-center max-w-3xl mx-auto mb-16">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/40 bg-accent/10 text-accent text-xs uppercase tracking-[0.25em] mb-5">
           <Crown className="h-3.5 w-3.5" /> Exclusivo para Associados
         </div>
-        <h2 className="font-serif text-3xl md:text-5xl font-bold">
+        <h2 className="font-serif text-4xl md:text-6xl font-bold">
           Clube de Benefícios <span className="text-accent">SBH</span>
         </h2>
         <p className="mt-5 text-primary-foreground/75 text-lg">
@@ -31,12 +32,12 @@ export const Club = () => (
         {items.map((item) => (
           <div
             key={item.title}
-            className="group rounded-2xl border border-primary-foreground/10 bg-primary-foreground/5 backdrop-blur p-7 hover:border-accent/50 hover:bg-primary-foreground/10 transition-smooth"
+            className="group rounded-[1.5rem] border border-primary-foreground/10 bg-primary-foreground/[0.055] backdrop-blur-xl p-7 hover:border-luxury/50 hover:bg-primary-foreground/10 hover:-translate-y-2 transition-smooth shadow-card-soft"
           >
-            <div className="h-12 w-12 rounded-xl bg-gold flex items-center justify-center mb-5 group-hover:scale-110 transition-smooth shadow-gold">
-              <item.icon className="h-6 w-6 text-accent-foreground" />
+            <div className="h-12 w-12 rounded-2xl bg-gold flex items-center justify-center mb-5 group-hover:scale-110 transition-smooth shadow-gold">
+              <item.icon className="h-6 w-6 text-luxury-foreground" />
             </div>
-            <h3 className="font-serif text-xl mb-2">{item.title}</h3>
+            <h3 className="font-serif text-2xl mb-2">{item.title}</h3>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">{item.desc}</p>
           </div>
         ))}

@@ -14,23 +14,23 @@ const QuemSomos = () => (
       title="Uma sociedade médica feita para o futuro da harmonização"
       description="Reunimos profissionais comprometidos com a ciência, a ética e o protagonismo médico na estética avançada."
     />
-    <section className="py-20 md:py-24">
+    <section className="py-20 md:py-24 bg-mist text-secondary-foreground">
       <div className="container grid md:grid-cols-3 gap-6">
         {pillars.map((p) => (
-          <div key={p.title} className="rounded-2xl border border-border bg-card p-8 shadow-card-soft hover:shadow-elegant transition-smooth">
+          <div key={p.title} className="rounded-[1.5rem] border border-secondary-foreground/10 bg-white/70 p-8 shadow-card-soft hover:shadow-elegant transition-smooth">
             <div className="h-14 w-14 rounded-xl bg-gold flex items-center justify-center mb-5 shadow-gold">
               <p.icon className="h-7 w-7 text-accent-foreground" />
             </div>
-            <h3 className="font-serif text-2xl text-primary mb-3">{p.title}</h3>
-            <p className="text-muted-foreground leading-relaxed">{p.desc}</p>
+            <h3 className="font-serif text-2xl text-secondary-foreground mb-3">{p.title}</h3>
+            <p className="text-secondary-foreground/65 leading-relaxed">{p.desc}</p>
           </div>
         ))}
       </div>
     </section>
-    <section className="py-20 bg-secondary/30">
+    <section className="py-20 bg-background text-primary-foreground">
       <div className="container max-w-3xl">
-        <h2 className="font-serif text-3xl md:text-4xl text-primary mb-6">Nossa história</h2>
-        <div className="space-y-5 text-muted-foreground text-lg leading-relaxed">
+        <h2 className="font-serif text-4xl md:text-5xl mb-6">Nossa história</h2>
+        <div className="space-y-5 text-primary-foreground/70 text-lg leading-relaxed">
           <p>
             A Sociedade Brasileira de Harmonização nasce com a ambição de elevar o padrão da harmonização médica no Brasil. Reunimos médicos com paixão pela ciência e pelo cuidado, promovendo estudos avançados — com destaque para o PMMA — e construindo um espaço único de networking, atualização e crescimento.
           </p>

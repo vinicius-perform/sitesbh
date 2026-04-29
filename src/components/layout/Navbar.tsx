@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -26,27 +26,29 @@ const moreLinks = [
 
 export const Navbar = () => {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const { pathname } = useLocation();
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-50 w-full">
-      <div className="bg-primary text-primary-foreground/80 text-xs">
-        <div className="container flex items-center justify-between py-2">
-          <span>contato@sbh.com.br</span>
-          <span className="hidden sm:inline">Excelência médica em harmonização</span>
-        </div>
-      </div>
-      <div className="bg-background/95 backdrop-blur border-b border-border">
+    <header className="fixed top-0 z-50 w-full px-3 pt-3">
+      <div className={`mx-auto max-w-[1480px] rounded-full border transition-smooth ${scrolled || open ? "border-primary-foreground/10 bg-primary/88 shadow-elegant backdrop-blur-xl" : "border-primary-foreground/10 bg-primary-foreground/[0.035] backdrop-blur-md"}`}>
         <div className="container flex h-20 items-center justify-between">
-          <Logo />
+          <Logo variant="light" />
           <nav className="hidden lg:flex items-center gap-1">
             {mainLinks.map((link) => (
               <NavLink
                 key={link.to}
                 to={link.to}
                 className={({ isActive }) =>
-                  `px-4 py-2 text-sm font-medium rounded-md transition-smooth hover:text-primary ${
-                    isActive ? "text-primary" : "text-foreground/70"
+                  `px-4 py-2 text-sm font-medium rounded-full transition-smooth hover:text-accent ${
+                    isActive ? "text-accent" : "text-primary-foreground/70"
                   }`
                 }
                 end={link.to === "/"}
@@ -55,7 +57,7 @@ export const Navbar = () => {
               </NavLink>
             ))}
             <DropdownMenu>
-              <DropdownMenuTrigger className="px-4 py-2 text-sm font-medium rounded-md text-foreground/70 hover:text-primary transition-smooth flex items-center gap-1 outline-none">
+              <DropdownMenuTrigger className="px-4 py-2 text-sm font-medium rounded-full text-primary-foreground/70 hover:text-accent transition-smooth flex items-center gap-1 outline-none">
                 Mais <ChevronDown className="h-4 w-4" />
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-48">
@@ -73,7 +75,7 @@ export const Navbar = () => {
             </Button>
           </div>
           <button
-            className="lg:hidden p-2 text-primary"
+            className="lg:hidden p-2 text-accent"
             onClick={() => setOpen(!open)}
             aria-label="Menu"
           >
@@ -81,15 +83,15 @@ export const Navbar = () => {
           </button>
         </div>
         {open && (
-          <div className="lg:hidden border-t border-border bg-background animate-fade-in">
+          <div className="lg:hidden border-t border-primary-foreground/10 bg-primary/96 animate-fade-in rounded-b-[2rem]">
             <div className="container py-4 flex flex-col gap-1">
               {[...mainLinks, ...moreLinks].map((link) => (
                 <Link
                   key={link.to}
                   to={link.to}
                   onClick={() => setOpen(false)}
-                  className={`px-4 py-3 text-sm font-medium rounded-md ${
-                    pathname === link.to ? "bg-secondary text-primary" : "text-foreground/80"
+                  className={`px-4 py-3 text-sm font-medium rounded-xl ${
+                    pathname === link.to ? "bg-primary-foreground/10 text-accent" : "text-primary-foreground/80"
                   }`}
                 >
                   {link.label}

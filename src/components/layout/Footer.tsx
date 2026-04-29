@@ -4,9 +4,9 @@ import { Logo } from "./Logo";
 
 export const Footer = () => {
   return (
-    <footer className="bg-primary text-primary-foreground">
-      <div className="container py-16">
-        <div className="grid gap-12 md:grid-cols-3">
+    <footer className="bg-primary-soft text-primary-foreground border-t border-primary-foreground/10">
+      <div className="container py-16 md:py-20">
+        <div className="grid gap-12 md:grid-cols-4">
           <div className="space-y-4">
             <div className="[&_a]:text-primary-foreground">
               <Logo variant="light" />
@@ -45,6 +45,10 @@ export const Footer = () => {
               <li><Link to="/encontre-seu-medico" className="hover:text-accent transition-smooth">Encontre seu Médico</Link></li>
               <li><Link to="/area-restrita" className="hover:text-accent transition-smooth">Área Restrita</Link></li>
             </ul>
+          </div>
+
+          <div>
+            <h4 className="font-serif text-lg mb-5 text-accent">Contato</h4>
             <div className="mt-6 space-y-2 text-sm text-primary-foreground/70">
               <div className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> contato@sbh.com.br</div>
               <div className="flex items-center gap-2"><MapPin className="h-4 w-4 text-accent" /> São Paulo — SP</div>

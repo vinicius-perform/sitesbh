@@ -28,30 +28,30 @@ const SejaAssociado = () => {
         title="Eleve sua carreira ao próximo nível"
         description="Junte-se à comunidade médica que está moldando o futuro da harmonização no Brasil."
       />
-      <section className="py-20">
+      <section className="py-20 bg-mist text-secondary-foreground">
         <div className="container grid lg:grid-cols-2 gap-12">
           <div>
-            <h2 className="font-serif text-3xl text-primary mb-6">O que você recebe</h2>
+            <h2 className="font-serif text-4xl text-secondary-foreground mb-6">O que você recebe</h2>
             <ul className="space-y-4">
               {perks.map((p) => (
                 <li key={p} className="flex items-start gap-3">
                   <span className="h-6 w-6 rounded-full bg-gold flex items-center justify-center flex-shrink-0 mt-0.5">
                     <Check className="h-3.5 w-3.5 text-accent-foreground" />
                   </span>
-                  <span className="text-foreground/80">{p}</span>
+                  <span className="text-secondary-foreground/75">{p}</span>
                 </li>
               ))}
             </ul>
 
-            <div className="mt-10 p-6 rounded-2xl bg-secondary/50 border border-border">
-              <p className="text-sm text-muted-foreground">
+            <div className="mt-10 p-6 rounded-2xl bg-white/65 border border-secondary-foreground/10">
+              <p className="text-sm text-secondary-foreground/65">
                 Aprovação sujeita à validação do CRM ativo e adesão ao código de ética da SBH.
               </p>
             </div>
           </div>
 
-          <form onSubmit={onSubmit} className="rounded-2xl bg-card border border-border p-8 shadow-elegant space-y-5">
-            <h3 className="font-serif text-2xl text-primary">Formulário de associação</h3>
+          <form onSubmit={onSubmit} className="rounded-[1.5rem] bg-white/80 border border-secondary-foreground/10 p-8 shadow-elegant space-y-5">
+            <h3 className="font-serif text-2xl text-secondary-foreground">Formulário de associação</h3>
             <div className="grid sm:grid-cols-2 gap-4">
               <div>
                 <Label htmlFor="name">Nome completo</Label>
