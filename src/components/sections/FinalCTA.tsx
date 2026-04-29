@@ -3,14 +3,14 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
 export const FinalCTA = () => (
-  <section className="py-20 md:py-24 bg-secondary/40">
+  <section className="py-24 md:py-32 bg-mist text-secondary-foreground">
     <div className="container">
-      <div className="relative rounded-3xl bg-hero text-primary-foreground p-10 md:p-16 overflow-hidden shadow-elegant">
-        <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-accent/20 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 w-96 h-96 rounded-full bg-accent/10 blur-3xl" />
-        <div className="relative max-w-2xl">
+      <div className="relative rounded-[2rem] bg-hero text-primary-foreground p-10 md:p-16 overflow-hidden shadow-elegant min-h-[420px] flex items-center">
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--primary-foreground)/0.04)_1px,transparent_1px)] bg-[size:86px_86px]" />
+        <div className="absolute top-0 right-0 w-1/2 h-full bg-[radial-gradient(circle_at_70%_30%,hsl(var(--luxury)/0.24),transparent_45%)]" />
+        <div className="relative max-w-3xl">
           <p className="text-accent text-sm uppercase tracking-[0.3em] mb-4">Sua nova fase começa agora</p>
-          <h2 className="font-serif text-3xl md:text-5xl font-bold leading-tight">
+          <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight">
             Faça parte da sociedade que defende o <span className="text-accent">protagonismo médico</span> na estética avançada
           </h2>
           <p className="mt-6 text-primary-foreground/80 text-lg">
