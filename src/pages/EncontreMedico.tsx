@@ -26,7 +26,7 @@ const EncontreMedico = () => {
         title="Encontre um médico associado SBH"
         description="Profissionais certificados, comprometidos com ética e segurança."
       />
-      <section className="py-16">
+      <section className="py-16 bg-mist text-secondary-foreground">
         <div className="container">
           <div className="max-w-2xl mx-auto mb-12 flex gap-3">
             <div className="relative flex-1">
@@ -43,18 +43,18 @@ const EncontreMedico = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filtered.map((d) => (
-              <div key={d.crm} className="rounded-2xl bg-card border border-border p-6 shadow-card-soft hover:shadow-elegant hover:-translate-y-1 transition-smooth">
+              <div key={d.crm} className="rounded-[1.5rem] bg-white/75 border border-secondary-foreground/10 p-6 shadow-card-soft hover:shadow-elegant hover:-translate-y-1 transition-smooth">
                 <div className="flex items-start gap-4">
                   <div className="h-14 w-14 rounded-full bg-gold flex items-center justify-center font-serif text-xl text-accent-foreground shadow-gold">
                     {d.name.split(" ")[1]?.[0] ?? "M"}
                   </div>
                   <div className="flex-1">
-                    <h3 className="font-serif text-lg text-primary">{d.name}</h3>
-                    <p className="text-xs text-muted-foreground">{d.crm}</p>
+                    <h3 className="font-serif text-lg text-secondary-foreground">{d.name}</h3>
+                    <p className="text-xs text-secondary-foreground/55">{d.crm}</p>
                   </div>
                   <BadgeCheck className="h-5 w-5 text-accent" />
                 </div>
-                <div className="mt-4 space-y-2 text-sm text-muted-foreground">
+                <div className="mt-4 space-y-2 text-sm text-secondary-foreground/65">
                   <p className="flex items-center gap-2"><MapPin className="h-4 w-4" /> {d.city}</p>
                   <p>{d.spec}</p>
                 </div>
