@@ -1,5 +1,6 @@
 import { PlayCircle, GraduationCap, Library, Users2, BellRing, ArrowRight, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import memberAreaCover from "@/assets/member-area-cover.png";
 
 const features = [
   { icon: PlayCircle, title: "Lives Exclusivas", desc: "Aulas ao vivo com os maiores nomes da harmonização médica." },
@@ -66,7 +67,14 @@ export const MemberArea = () => (
           </div>
 
           <div className="rounded-2xl overflow-hidden border border-primary-foreground/10 bg-gradient-to-br from-primary-foreground/5 to-transparent">
-            <div className="aspect-video relative bg-[radial-gradient(circle_at_center,hsl(var(--accent)/0.25),transparent_70%)] flex items-center justify-center">
+            <div className="aspect-video relative flex items-center justify-center overflow-hidden">
+              <img
+                src={memberAreaCover}
+                alt="Capa da live exclusiva da Área de Membros SBH"
+                className="absolute inset-0 h-full w-full object-cover"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-primary/25" />
               <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500 text-white text-[10px] font-semibold uppercase tracking-wider">
                 <span className="h-1.5 w-1.5 rounded-full bg-white animate-pulse" /> Ao Vivo
               </div>
