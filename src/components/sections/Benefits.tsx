@@ -17,7 +17,7 @@ export const Benefits = () => (
         <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight">
           Tudo que você precisa para crescer com autoridade
         </h2>
-        <p className="mt-5 text-primary-foreground/68 text-lg">
+        <p className="mt-5 text-primary-foreground/70 text-lg">
           Recursos exclusivos, networking qualificado e suporte completo para sua jornada médica.
         </p>
       </div>
