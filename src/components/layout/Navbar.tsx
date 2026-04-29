@@ -48,7 +48,7 @@ export const Navbar = () => {
                 to={link.to}
                 className={({ isActive }) =>
                   `px-4 py-2 text-sm font-medium rounded-full transition-smooth hover:text-accent ${
-                    isActive ? "text-accent" : "text-primary-foreground/72"
+                    isActive ? "text-accent" : "text-primary-foreground/70"
                   }`
                 }
                 end={link.to === "/"}
@@ -57,7 +57,7 @@ export const Navbar = () => {
               </NavLink>
             ))}
             <DropdownMenu>
-              <DropdownMenuTrigger className="px-4 py-2 text-sm font-medium rounded-full text-primary-foreground/72 hover:text-accent transition-smooth flex items-center gap-1 outline-none">
+              <DropdownMenuTrigger className="px-4 py-2 text-sm font-medium rounded-full text-primary-foreground/70 hover:text-accent transition-smooth flex items-center gap-1 outline-none">
                 Mais <ChevronDown className="h-4 w-4" />
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-48">
