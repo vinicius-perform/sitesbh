@@ -10,7 +10,7 @@ const trustItems = [
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-[calc(100vh-112px)] bg-hero text-primary-foreground overflow-hidden">
+    <section className="relative min-h-[calc(100vh-92px)] bg-hero text-primary-foreground overflow-hidden -mt-[92px] pt-[92px]">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--primary-foreground)/0.045)_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--primary-foreground)/0.035)_1px,transparent_1px)] bg-[size:76px_76px] opacity-40" />
       <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-background to-transparent" />
 
