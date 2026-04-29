@@ -8,34 +8,32 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* SBH brand palette — green-only system */
-    /* Chinese White #D6F2DB as soft background */
-    --background: 134 47% 96%;
-    --foreground: 161 56% 7%;   /* Chinese Black #081C15 */
+    /* SBH premium 2026 palette */
+    --background: 162 74% 9%;      /* #06281E */
+    --foreground: 128 100% 99%;    /* #F8FFF9 */
 
-    --card: 0 0% 100%;
-    --card-foreground: 161 56% 7%;
+    --card: 158 74% 6%;
+    --card-foreground: 128 100% 99%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 161 56% 7%;
+    --popover: 158 74% 6%;
+    --popover-foreground: 128 100% 99%;
 
-    /* Primary: Chinese Black #081C15 (deep forest) */
-    --primary: 161 56% 7%;
-    --primary-foreground: 0 0% 100%;
-    --primary-soft: 162 65% 9%;     /* Pantone 6145 #092F25 */
-    --primary-glow: 145 35% 35%;    /* Deep Aquamarine balanced */
+    --primary: 162 74% 9%;
+    --primary-foreground: 128 100% 99%;
+    --primary-soft: 158 74% 6%;
+    --primary-glow: 135 73% 76%;
 
-    /* Secondary: Chinese White */
-    --secondary: 134 47% 90%;
-    --secondary-foreground: 161 56% 7%;
+    --secondary: 140 30% 95%;
+    --secondary-foreground: 145 33% 9%;
 
-    --muted: 134 30% 93%;
-    --muted-foreground: 154 18% 32%;
+    --muted: 156 25% 14%;
+    --muted-foreground: 140 22% 78%;
 
-    /* Accent: Turquoise Green #94D4B1 (Pantone 352C) */
-    --accent: 144 44% 71%;
+    --accent: 135 73% 76%;
     --accent-foreground: 161 56% 7%;
-    --accent-soft: 144 50% 82%;
+    --accent-soft: 135 74% 86%;
+    --luxury: 48 53% 66%;
+    --luxury-foreground: 145 33% 9%;
 
     /* Brand greens (named tokens) */
     --brand-deep: 161 56% 7%;        /* Chinese Black */
@@ -47,22 +45,22 @@ All colors MUST be HSL.
     --destructive: 0 72% 50%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 144 20% 86%;
-    --input: 144 20% 86%;
-    --ring: 161 56% 7%;
+    --border: 0 0% 100% / 0.08;
+    --input: 0 0% 100% / 0.12;
+    --ring: 135 73% 76%;
 
-    --radius: 0.75rem;
+    --radius: 1.25rem;
 
     /* Gradients — green ecosystem only */
-    --gradient-hero: linear-gradient(135deg, hsl(161 56% 7%) 0%, hsl(162 65% 9%) 55%, hsl(145 35% 18%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(144 44% 71%), hsl(145 35% 45%));
-    --gradient-mist: linear-gradient(135deg, hsl(134 47% 92%), hsl(144 44% 82%));
-    --gradient-subtle: linear-gradient(180deg, hsl(134 47% 97%), hsl(134 47% 92%));
+    --gradient-hero: radial-gradient(circle at 76% 24%, hsl(135 73% 76% / 0.16), transparent 34%), linear-gradient(135deg, hsl(162 74% 9%) 0%, hsl(158 74% 6%) 52%, hsl(160 85% 4%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(48 53% 66%), hsl(135 73% 76%));
+    --gradient-mist: linear-gradient(135deg, hsl(140 30% 95%), hsl(135 46% 90%));
+    --gradient-subtle: linear-gradient(180deg, hsl(162 74% 9%), hsl(158 74% 6%));
 
     /* Shadows */
-    --shadow-elegant: 0 24px 60px -20px hsl(161 56% 7% / 0.28);
-    --shadow-card: 0 4px 20px -4px hsl(161 40% 12% / 0.08);
-    --shadow-gold: 0 12px 40px -10px hsl(144 44% 45% / 0.45);
+    --shadow-elegant: 0 34px 90px -28px hsl(0 0% 0% / 0.55);
+    --shadow-card: 0 18px 50px -28px hsl(0 0% 0% / 0.55);
+    --shadow-gold: 0 18px 50px -22px hsl(48 53% 66% / 0.55);
 
     /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -118,7 +116,7 @@ All colors MUST be HSL.
   }
 
   h1, h2, h3, h4 {
-    @apply font-serif tracking-tight;
+    @apply font-serif tracking-normal;
   }
 }
 
@@ -135,6 +133,12 @@ All colors MUST be HSL.
   .bg-gold {
     background: var(--gradient-gold);
   }
+  .bg-mist {
+    background: var(--gradient-mist);
+  }
+  .glass-card {
+    @apply border border-primary-foreground/10 bg-primary-foreground/[0.06] backdrop-blur-xl shadow-card-soft;
+  }
   .shadow-elegant {
     box-shadow: var(--shadow-elegant);
   }
@@ -146,5 +150,20 @@ All colors MUST be HSL.
   }
   .transition-smooth {
     transition: var(--transition-smooth);
+  }
+  .premium-shine {
+    position: relative;
+    overflow: hidden;
+  }
+  .premium-shine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-120%);
+    background: linear-gradient(90deg, transparent, hsl(0 0% 100% / 0.22), transparent);
+    transition: transform 0.7s ease;
+  }
+  .premium-shine:hover::after {
+    transform: translateX(120%);
   }
 }
