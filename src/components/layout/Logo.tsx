@@ -13,13 +13,7 @@ export const Logo = ({ variant = "dark" }: { variant?: "dark" | "light" }) => {
         height={48}
         className="h-14 md:h-16 w-auto object-contain transition-smooth group-hover:opacity-90"
       />
-      <span
-        className={`hidden sm:block text-[10px] uppercase tracking-[0.25em] border-l pl-3 ml-1 leading-tight ${
-          isLight
-            ? "text-primary-foreground/70 border-primary-foreground/20"
-            : "text-muted-foreground border-border"
-        }`}
-      >
+      <span className="hidden sm:block text-[10px] uppercase tracking-[0.25em] border-l pl-3 ml-1 leading-tight text-primary-foreground/68 border-primary-foreground/18">
         Sociedade Brasileira<br />de Harmonização
       </span>
     </Link>
