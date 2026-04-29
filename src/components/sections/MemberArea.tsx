@@ -9,20 +9,18 @@ const features = [
 ];
 
 export const MemberArea = () => (
-  <section className="py-20 md:py-28 bg-primary text-primary-foreground relative overflow-hidden">
-    <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_20%_30%,hsl(var(--accent)/0.35),transparent_55%)]" />
-    <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_80%_70%,hsl(var(--accent)/0.25),transparent_50%)]" />
+  <section className="py-24 md:py-32 bg-mist text-secondary-foreground relative overflow-hidden">
+    <div className="absolute inset-0 opacity-80 bg-[radial-gradient(circle_at_20%_30%,hsl(var(--accent)/0.35),transparent_45%)]" />
 
     <div className="container relative grid lg:grid-cols-2 gap-14 items-center">
-      {/* Left: Copy */}
       <div className="space-y-7">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/40 bg-accent/10 text-accent text-xs uppercase tracking-[0.25em]">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-secondary-foreground/10 bg-white/50 text-secondary-foreground text-xs uppercase tracking-[0.25em]">
           <Lock className="h-3.5 w-3.5" /> Área de Membros SBH
         </div>
-        <h2 className="font-serif text-3xl md:text-5xl font-bold leading-tight">
-          Acesso premium às <span className="text-accent">técnicas médicas</span> mais avançadas
+        <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight">
+          Acesso premium às <span className="text-brand-aqua">técnicas médicas</span> mais avançadas
         </h2>
-        <p className="text-lg text-primary-foreground/75 leading-relaxed max-w-xl">
+        <p className="text-lg text-secondary-foreground/70 leading-relaxed max-w-xl">
           Uma plataforma exclusiva com lives semanais, aulas inéditas e uma biblioteca em constante expansão. Conecte-se com referências da harmonização e acelere sua evolução profissional.
         </p>
 
@@ -30,14 +28,14 @@ export const MemberArea = () => (
           {features.map((f) => (
             <div
               key={f.title}
-              className="flex gap-4 p-5 rounded-2xl border border-primary-foreground/10 bg-primary-foreground/5 backdrop-blur hover:border-accent/40 hover:bg-primary-foreground/10 transition-smooth"
+              className="flex gap-4 p-5 rounded-2xl border border-secondary-foreground/10 bg-white/60 backdrop-blur hover:border-brand-aqua/40 hover:bg-white/80 transition-smooth shadow-card-soft"
             >
-              <div className="h-11 w-11 shrink-0 rounded-xl bg-accent/15 flex items-center justify-center">
+              <div className="h-11 w-11 shrink-0 rounded-xl bg-primary flex items-center justify-center">
                 <f.icon className="h-5 w-5 text-accent" />
               </div>
               <div>
                 <h3 className="font-serif text-lg leading-tight mb-1">{f.title}</h3>
-                <p className="text-sm text-primary-foreground/70 leading-snug">{f.desc}</p>
+                <p className="text-sm text-secondary-foreground/65 leading-snug">{f.desc}</p>
               </div>
             </div>
           ))}
@@ -55,11 +53,9 @@ export const MemberArea = () => (
         </div>
       </div>
 
-      {/* Right: Visual mockup */}
       <div className="relative">
-        <div className="absolute -inset-6 bg-gradient-to-br from-accent/30 via-accent/10 to-transparent rounded-3xl blur-3xl" />
-        <div className="relative rounded-3xl border border-accent/20 bg-primary/60 backdrop-blur-md p-6 shadow-elegant">
-          {/* Browser bar */}
+        <div className="absolute -inset-6 bg-accent/30 rounded-[2rem] blur-3xl" />
+        <div className="relative rounded-[1.75rem] border border-primary-foreground/10 bg-primary/95 text-primary-foreground backdrop-blur-md p-6 shadow-elegant">
           <div className="flex items-center gap-2 mb-5">
             <span className="h-2.5 w-2.5 rounded-full bg-primary-foreground/20" />
             <span className="h-2.5 w-2.5 rounded-full bg-primary-foreground/20" />
@@ -69,7 +65,6 @@ export const MemberArea = () => (
             </div>
           </div>
 
-          {/* Live card */}
           <div className="rounded-2xl overflow-hidden border border-primary-foreground/10 bg-gradient-to-br from-primary-foreground/5 to-transparent">
             <div className="aspect-video relative bg-[radial-gradient(circle_at_center,hsl(var(--accent)/0.25),transparent_70%)] flex items-center justify-center">
               <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500 text-white text-[10px] font-semibold uppercase tracking-wider">
@@ -91,7 +86,6 @@ export const MemberArea = () => (
             </div>
           </div>
 
-          {/* Schedule list */}
           <div className="mt-4 space-y-2">
             <p className="text-[10px] uppercase tracking-[0.25em] text-primary-foreground/50 px-1">Próximas lives</p>
             {[
