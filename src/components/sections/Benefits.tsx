@@ -10,14 +10,14 @@ const benefits = [
 ];
 
 export const Benefits = () => (
-  <section className="py-24 md:py-32 bg-background text-primary-foreground">
+  <section className="py-24 md:py-32 bg-mist text-secondary-foreground">
     <div className="container">
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <p className="text-accent text-sm uppercase tracking-[0.3em] mb-3">Por que a SBH</p>
-        <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight">
+        <p className="text-brand-feldgrau text-sm uppercase tracking-[0.3em] mb-3">Por que a SBH</p>
+        <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight text-secondary-foreground">
           Tudo que você precisa para crescer com autoridade
         </h2>
-        <p className="mt-5 text-primary-foreground/70 text-lg">
+        <p className="mt-5 text-secondary-foreground/65 text-lg">
           Recursos exclusivos, networking qualificado e suporte completo para sua jornada médica.
         </p>
       </div>
@@ -26,15 +26,15 @@ export const Benefits = () => (
         {benefits.map((b, i) => (
           <div
             key={b.title}
-            className="group relative glass-card rounded-[1.5rem] p-8 hover:border-accent/40 hover:-translate-y-2 transition-smooth overflow-hidden"
+            className="group relative rounded-[1.5rem] border border-secondary-foreground/10 bg-white/70 p-8 shadow-card-soft hover:shadow-elegant hover:-translate-y-2 transition-smooth overflow-hidden"
             style={{ animationDelay: `${i * 80}ms` }}
           >
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,hsl(var(--accent)/0.12),transparent_35%)] opacity-0 group-hover:opacity-100 transition-smooth" />
-            <div className="relative h-14 w-14 rounded-2xl bg-primary-foreground/[0.06] group-hover:bg-gold flex items-center justify-center mb-6 transition-smooth">
-              <b.icon className="h-7 w-7 text-accent group-hover:text-luxury-foreground transition-smooth" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,hsl(var(--luxury)/0.12),transparent_35%)] opacity-0 group-hover:opacity-100 transition-smooth" />
+            <div className="relative h-14 w-14 rounded-2xl bg-secondary-foreground/[0.06] group-hover:bg-gold flex items-center justify-center mb-6 transition-smooth">
+              <b.icon className="h-7 w-7 text-brand-aqua group-hover:text-luxury-foreground transition-smooth" />
             </div>
-            <h3 className="relative font-serif text-2xl mb-3">{b.title}</h3>
-            <p className="relative text-primary-foreground/65 leading-relaxed">{b.desc}</p>
+            <h3 className="relative font-serif text-2xl text-secondary-foreground mb-3">{b.title}</h3>
+            <p className="relative text-secondary-foreground/65 leading-relaxed">{b.desc}</p>
           </div>
         ))}
       </div>
