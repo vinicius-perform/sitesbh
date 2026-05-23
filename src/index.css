@@ -8,59 +8,63 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* SBH premium 2026 palette */
-    --background: 162 74% 9%;      /* #06281E */
-    --foreground: 128 100% 99%;    /* #F8FFF9 */
+    /* SBH Brand Identity — Premium Medical (from brand book) */
+    /* Greens: #19372d (deep) · #285345 (mid) · #16251E (text-dark) */
+    /* Gold:   #e5c18d  · Off-white: #fdfaf0 / #f8f5ef */
 
-    --card: 158 74% 6%;
-    --card-foreground: 128 100% 99%;
+    --background: 155 38% 16%;        /* #19372d */
+    --foreground: 46 76% 97%;         /* #fdfaf0 */
 
-    --popover: 158 74% 6%;
-    --popover-foreground: 128 100% 99%;
+    --card: 155 35% 13%;
+    --card-foreground: 46 76% 97%;
 
-    --primary: 162 74% 9%;
-    --primary-foreground: 128 100% 99%;
-    --primary-soft: 158 74% 6%;
-    --primary-glow: 135 73% 76%;
+    --popover: 155 35% 13%;
+    --popover-foreground: 46 76% 97%;
 
-    --secondary: 140 30% 95%;
-    --secondary-foreground: 145 33% 9%;
+    --primary: 155 38% 16%;           /* deep green */
+    --primary-foreground: 46 76% 97%; /* off-white */
+    --primary-soft: 155 35% 24%;      /* #285345 mid green */
+    --primary-glow: 35 64% 73%;       /* gold glow */
 
-    --muted: 156 25% 14%;
-    --muted-foreground: 140 22% 78%;
+    --secondary: 42 50% 96%;          /* champagne off-white */
+    --secondary-foreground: 150 27% 12%; /* #16251E */
 
-    --accent: 135 73% 76%;
-    --accent-foreground: 161 56% 7%;
-    --accent-soft: 135 74% 86%;
-    --luxury: 48 53% 66%;
-    --luxury-foreground: 145 33% 9%;
+    --muted: 155 25% 22%;
+    --muted-foreground: 46 25% 78%;
 
-    /* Brand greens (named tokens) */
-    --brand-deep: 161 56% 7%;        /* Chinese Black */
-    --brand-aqua: 145 35% 39%;       /* Deep Aquamarine */
-    --brand-feldgrau: 144 20% 34%;   /* Feldgrau */
-    --brand-turquoise: 144 44% 71%;  /* Turquoise Green */
-    --brand-mist: 134 47% 86%;       /* Chinese White */
+    --accent: 35 64% 73%;             /* #e5c18d luxury gold */
+    --accent-foreground: 155 38% 16%;
+    --accent-soft: 35 70% 84%;        /* champagne */
+    --luxury: 35 64% 73%;
+    --luxury-foreground: 155 38% 16%;
 
-    --destructive: 0 72% 50%;
+    /* Brand named tokens — refined institutional greens + gold */
+    --brand-deep: 150 27% 12%;        /* near-black green */
+    --brand-aqua: 155 35% 24%;        /* #285345 emerald */
+    --brand-feldgrau: 155 18% 32%;    /* muted petroleum */
+    --brand-turquoise: 35 64% 73%;    /* alias → gold */
+    --brand-mist: 42 50% 96%;         /* off-white */
+    --brand-champagne: 35 56% 86%;    /* soft beige */
+
+    --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 98%;
 
     --border: 0 0% 100% / 0.08;
     --input: 0 0% 100% / 0.12;
-    --ring: 135 73% 76%;
+    --ring: 35 64% 73%;
 
-    --radius: 1.25rem;
+    --radius: 0.75rem;
 
-    /* Gradients — green ecosystem only */
-    --gradient-hero: radial-gradient(circle at 76% 24%, hsl(135 73% 76% / 0.16), transparent 34%), linear-gradient(135deg, hsl(162 74% 9%) 0%, hsl(158 74% 6%) 52%, hsl(160 85% 4%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(48 53% 66%), hsl(135 73% 76%));
-    --gradient-mist: linear-gradient(135deg, hsl(140 30% 95%), hsl(135 46% 90%));
-    --gradient-subtle: linear-gradient(180deg, hsl(162 74% 9%), hsl(158 74% 6%));
+    /* Gradients — institutional green + luxury gold */
+    --gradient-hero: radial-gradient(ellipse at 78% 22%, hsl(35 64% 73% / 0.10), transparent 48%), radial-gradient(ellipse at 10% 90%, hsl(155 35% 24% / 0.55), transparent 55%), linear-gradient(160deg, hsl(155 38% 16%) 0%, hsl(150 35% 11%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(35 70% 78%), hsl(35 64% 65%));
+    --gradient-mist: linear-gradient(180deg, hsl(42 60% 98%), hsl(35 50% 94%));
+    --gradient-subtle: linear-gradient(180deg, hsl(155 38% 16%), hsl(150 35% 11%));
 
     /* Shadows */
-    --shadow-elegant: 0 34px 90px -28px hsl(0 0% 0% / 0.55);
-    --shadow-card: 0 18px 50px -28px hsl(0 0% 0% / 0.55);
-    --shadow-gold: 0 18px 50px -22px hsl(48 53% 66% / 0.55);
+    --shadow-elegant: 0 40px 90px -30px hsl(150 50% 4% / 0.55);
+    --shadow-card: 0 18px 50px -28px hsl(150 30% 8% / 0.35);
+    --shadow-gold: 0 18px 50px -18px hsl(35 64% 55% / 0.45);
 
     /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -116,7 +120,8 @@ All colors MUST be HSL.
   }
 
   h1, h2, h3, h4 {
-    @apply font-serif tracking-normal;
+    @apply font-serif tracking-tight;
+    font-feature-settings: "liga", "dlig";
   }
 }
 
@@ -126,6 +131,17 @@ All colors MUST be HSL.
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
+  }
+  .gold-divider {
+    background: linear-gradient(90deg, transparent, hsl(var(--accent) / 0.7), transparent);
+    height: 1px;
+    width: 100%;
+  }
+  .gold-rule {
+    height: 1px;
+    width: 3.5rem;
+    background: hsl(var(--accent));
+    display: inline-block;
   }
   .bg-hero {
     background: var(--gradient-hero);

@@ -32,7 +32,7 @@ const Eventos = () => (
                 <span className="flex items-center gap-1"><Users className="h-4 w-4" /> {e.attendees}</span>
               </div>
             </div>
-            <Button variant="hero">Inscrever-se</Button>
+            <Button variant="gold">Inscrever-se</Button>
           </article>
         ))}
       </div>

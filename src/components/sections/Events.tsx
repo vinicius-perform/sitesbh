@@ -9,34 +9,38 @@ const events = [
 ];
 
 export const Events = () => (
-  <section className="py-24 md:py-32 bg-background text-primary-foreground">
+  <section className="py-28 md:py-36 bg-mist text-secondary-foreground">
     <div className="container">
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
-        <div className="max-w-xl">
-          <p className="text-accent text-sm uppercase tracking-[0.3em] mb-3">Agenda</p>
-          <h2 className="font-serif text-4xl md:text-6xl font-bold">Próximos eventos</h2>
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div className="max-w-2xl">
+          <div className="flex items-center gap-4 mb-5">
+            <span className="gold-rule" />
+            <p className="text-secondary-foreground/55 text-[11px] uppercase tracking-[0.35em]">Agenda</p>
+          </div>
+          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+            Eventos, congressos e <em className="not-italic text-brand-aqua">encontros exclusivos</em>
+          </h2>
         </div>
         <Button asChild variant="outline">
           <Link to="/eventos">Ver todos <ArrowRight className="h-4 w-4" /></Link>
         </Button>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid md:grid-cols-3 gap-px bg-secondary-foreground/10 border border-secondary-foreground/10">
         {events.map((e) => (
-          <article key={e.title} className="group rounded-[1.5rem] glass-card overflow-hidden hover:-translate-y-2 hover:border-accent/40 transition-smooth">
-            <div className="bg-primary-soft h-36 relative flex items-end p-5 border-b border-primary-foreground/10">
-              <span className="absolute top-4 right-4 text-xs px-3 py-1 rounded-full bg-accent text-accent-foreground font-medium">{e.tag}</span>
-              <p className="text-primary-foreground font-serif text-lg">{e.date}</p>
+          <article key={e.title} className="group bg-mist hover:bg-white transition-smooth p-8 flex flex-col">
+            <div className="flex items-center justify-between mb-8">
+              <p className="font-serif text-2xl text-brand-aqua">{e.date}</p>
+              <span className="text-[10px] uppercase tracking-[0.25em] text-accent border border-accent/40 px-3 py-1 rounded-full">{e.tag}</span>
             </div>
-            <div className="p-6">
-              <h3 className="font-serif text-2xl mb-2 group-hover:text-accent transition-smooth">{e.title}</h3>
-              <div className="flex items-center gap-2 text-sm text-primary-foreground/65">
-                <MapPin className="h-4 w-4" /> {e.city}
-              </div>
-              <Link to="/eventos" className="mt-5 inline-flex items-center text-sm font-medium text-accent hover:text-luxury transition-smooth">
-                Saiba mais <ArrowRight className="h-4 w-4 ml-1" />
-              </Link>
+            <div className="gold-divider mb-6" />
+            <h3 className="font-serif text-2xl text-secondary-foreground mb-4 leading-tight">{e.title}</h3>
+            <div className="flex items-center gap-2 text-sm text-secondary-foreground/60 font-light">
+              <MapPin className="h-4 w-4 text-accent" /> {e.city}
             </div>
+            <Link to="/eventos" className="mt-6 inline-flex items-center text-sm font-medium text-brand-aqua hover:text-accent transition-smooth">
+              Saiba mais <ArrowRight className="h-4 w-4 ml-1" />
+            </Link>
           </article>
         ))}
       </div>

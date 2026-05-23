@@ -2,16 +2,19 @@ import { Link } from "react-router-dom";
 import { Mail, MapPin, Instagram, Linkedin, Facebook } from "lucide-react";
 import { Logo } from "./Logo";
 
+import { BodySymbol } from "@/components/brand/BodySymbol";
+
 export const Footer = () => {
   return (
-    <footer className="bg-primary-soft text-primary-foreground border-t border-primary-foreground/10">
-      <div className="container py-16 md:py-20">
+    <footer className="relative bg-primary text-primary-foreground border-t border-accent/20 overflow-hidden">
+      <BodySymbol className="absolute -right-16 -top-8 h-[140%] w-auto text-accent/8 pointer-events-none" />
+      <div className="container py-20 md:py-24 relative">
         <div className="grid gap-12 md:grid-cols-4">
           <div className="space-y-4">
             <div className="[&_a]:text-primary-foreground">
               <Logo variant="light" />
             </div>
-            <p className="text-sm text-primary-foreground/70 leading-relaxed max-w-xs">
+            <p className="text-sm text-primary-foreground/70 leading-relaxed max-w-xs font-light">
               Sociedade Brasileira de Harmonização — referência nacional em ciência, ética e excelência médica na harmonização.
             </p>
             <div className="flex gap-3 pt-2">
@@ -29,8 +32,8 @@ export const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-serif text-lg mb-5 text-accent">Institucional</h4>
-            <ul className="space-y-3 text-sm text-primary-foreground/80">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-accent mb-6 font-sans">Institucional</p>
+            <ul className="space-y-3 text-sm text-primary-foreground/75 font-light">
               <li><Link to="/quem-somos" className="hover:text-accent transition-smooth">Quem Somos</Link></li>
               <li><Link to="/legislacao" className="hover:text-accent transition-smooth">Legislação & Ética</Link></li>
               <li><Link to="/publicacoes" className="hover:text-accent transition-smooth">Publicações</Link></li>
@@ -39,8 +42,8 @@ export const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-serif text-lg mb-5 text-accent">Acesso Rápido</h4>
-            <ul className="space-y-3 text-sm text-primary-foreground/80">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-accent mb-6 font-sans">Acesso Rápido</p>
+            <ul className="space-y-3 text-sm text-primary-foreground/75 font-light">
               <li><Link to="/seja-associado" className="hover:text-accent transition-smooth">Seja um Associado</Link></li>
               <li><Link to="/encontre-seu-medico" className="hover:text-accent transition-smooth">Encontre seu Médico</Link></li>
               <li><Link to="/area-restrita" className="hover:text-accent transition-smooth">Área Restrita</Link></li>
@@ -48,15 +51,15 @@ export const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-serif text-lg mb-5 text-accent">Contato</h4>
-            <div className="mt-6 space-y-2 text-sm text-primary-foreground/70">
-              <div className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> contato@sbh.com.br</div>
+            <p className="text-[10px] uppercase tracking-[0.35em] text-accent mb-6 font-sans">Contato</p>
+            <div className="space-y-3 text-sm text-primary-foreground/75 font-light">
+              <div className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> contato@sbharmonizacao.com.br</div>
               <div className="flex items-center gap-2"><MapPin className="h-4 w-4 text-accent" /> São Paulo — SP</div>
             </div>
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between gap-4 text-xs text-primary-foreground/60">
+        <div className="mt-16 pt-8 border-t border-accent/15 flex flex-col md:flex-row justify-between gap-4 text-xs text-primary-foreground/55 font-light">
           <p>© {new Date().getFullYear()} Sociedade Brasileira de Harmonização. Todos os direitos reservados.</p>
           <p>Termos de Uso · Política de Privacidade</p>
         </div>

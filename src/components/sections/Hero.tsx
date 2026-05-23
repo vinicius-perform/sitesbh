@@ -1,74 +1,54 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Stethoscope, Sparkles, Award, Network, ShieldCheck } from "lucide-react";
+import { ArrowRight, Award, ShieldCheck, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
-const trustItems = [
-  { icon: Award, title: "Certificação oficial", desc: "Validação institucional SBH" },
-  { icon: Network, title: "Networking nacional", desc: "Conexão com médicos líderes" },
-  { icon: ShieldCheck, title: "Benefícios exclusivos", desc: "Acesso premium ao ecossistema" },
-];
+import { BodySymbol } from "@/components/brand/BodySymbol";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-[calc(100vh-92px)] bg-hero text-primary-foreground overflow-hidden -mt-[92px] pt-[92px]">
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--primary-foreground)/0.045)_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--primary-foreground)/0.035)_1px,transparent_1px)] bg-[size:76px_76px] opacity-40" />
-      <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-background to-transparent" />
+    <section className="relative min-h-[88vh] bg-hero text-primary-foreground overflow-hidden -mt-[116px] md:-mt-[125px] pt-[116px] md:pt-[125px]">
+      {/* Subtle architectural depth — faint vertical light */}
+      <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[1200px] bg-[radial-gradient(ellipse_at_center,hsl(var(--accent)/0.07),transparent_60%)] pointer-events-none" />
+      {/* Gold hairlines */}
+      <div className="absolute inset-x-0 top-[92px] h-px bg-gradient-to-r from-transparent via-accent/40 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-accent/25 to-transparent" />
+      {/* Body-contour watermark */}
+      <BodySymbol className="absolute right-[4%] top-1/2 -translate-y-1/2 h-[120%] w-auto text-accent/20 hidden md:block" />
 
-      <div className="container relative py-20 lg:py-28">
-        <div className="grid lg:grid-cols-12 gap-14 items-center">
-        <div className="lg:col-span-7 space-y-8 animate-fade-in-up">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/30 bg-accent/10 text-accent text-xs uppercase tracking-[0.25em]">
-            <Sparkles className="h-3.5 w-3.5" /> Excelência Médica Nacional
+      <div className="container relative py-24 lg:py-36">
+        <div className="max-w-5xl">
+          <div className="flex items-center gap-4 mb-8 animate-fade-in">
+            <span className="gold-rule" />
+            <p className="text-accent text-[11px] font-sans uppercase tracking-[0.42em]">
+              Sociedade Brasileira de Harmonização
+            </p>
           </div>
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-[5.6rem] font-bold leading-[0.98] max-w-5xl">
-            Torne-se referência em <span className="text-accent">harmonização</span> e acelere sua carreira médica
+
+          <h1 className="font-serif text-5xl md:text-7xl lg:text-[5.8rem] font-normal leading-[1.02] tracking-tight animate-fade-in-up">
+            Excelência em <em className="not-italic text-accent font-normal">harmonização médica</em> com autoridade, ciência e sofisticação
           </h1>
-          <p className="text-lg md:text-xl text-primary-foreground/75 max-w-2xl leading-relaxed">
-            A SBH reúne médicos comprometidos com a ciência e a ética, oferecendo qualificação avançada, networking de alto nível e protagonismo na harmonização médica.
+
+          <p className="mt-8 max-w-2xl text-lg md:text-xl text-primary-foreground/72 leading-relaxed font-light animate-fade-in-up">
+            A SBH reúne profissionais comprometidos com ciência, ética, educação continuada e a valorização da prática médica em harmonização.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 pt-2">
-            <Button asChild variant="hero" size="xl">
+
+          <div className="mt-12 flex flex-col sm:flex-row gap-4 animate-fade-in-up">
+            <Button asChild variant="gold" size="xl">
               <Link to="/seja-associado">
                 Seja um Associado <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
             <Button asChild variant="outlineLight" size="xl">
-              <Link to="/encontre-seu-medico">Encontrar um Médico</Link>
+              <Link to="/encontre-seu-medico">Encontre seu Médico</Link>
             </Button>
           </div>
 
-          <div className="flex flex-wrap items-center gap-6 pt-6 text-sm text-primary-foreground/70">
-            <div className="flex items-center gap-2"><Award className="h-4 w-4 text-accent" /> Certificação oficial</div>
-            <div className="flex items-center gap-2"><Stethoscope className="h-4 w-4 text-accent" /> 100% médica</div>
+          <div className="mt-16 flex flex-wrap items-center gap-x-10 gap-y-4 text-sm text-primary-foreground/65 font-light animate-fade-in">
+            <div className="flex items-center gap-2.5"><Award className="h-4 w-4 text-accent" /> Certificação institucional</div>
+            <div className="hidden sm:block h-3 w-px bg-primary-foreground/15" />
+            <div className="flex items-center gap-2.5"><ShieldCheck className="h-4 w-4 text-accent" /> 100% médica</div>
+            <div className="hidden sm:block h-3 w-px bg-primary-foreground/15" />
+            <div className="flex items-center gap-2.5"><GraduationCap className="h-4 w-4 text-accent" /> Educação continuada</div>
           </div>
-        </div>
-        <div className="lg:col-span-5 relative animate-float-premium">
-          <div className="absolute -inset-8 rounded-[2rem] bg-accent/10 blur-3xl" />
-          <div className="relative rounded-[1.75rem] glass-card p-7 md:p-8 rotate-1">
-            <div className="flex items-center justify-between border-b border-primary-foreground/10 pb-5 mb-6">
-              <div>
-                <p className="text-xs uppercase tracking-[0.28em] text-accent">SBH Trust Index</p>
-                <p className="font-serif text-3xl mt-1">Autoridade médica</p>
-              </div>
-              <div className="h-12 w-12 rounded-full bg-gold flex items-center justify-center shadow-gold">
-                <ShieldCheck className="h-6 w-6 text-luxury-foreground" />
-              </div>
-            </div>
-            <div className="space-y-4">
-              {trustItems.map((item) => (
-                <div key={item.title} className="flex gap-4 rounded-2xl border border-primary-foreground/10 bg-primary-foreground/[0.045] p-4 hover:bg-primary-foreground/[0.08] transition-smooth">
-                  <div className="h-11 w-11 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
-                    <item.icon className="h-5 w-5 text-accent" />
-                  </div>
-                  <div>
-                    <h3 className="font-serif text-lg leading-tight">{item.title}</h3>
-                    <p className="text-sm text-primary-foreground/60">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
         </div>
       </div>
     </section>

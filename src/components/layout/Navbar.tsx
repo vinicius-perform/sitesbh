@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, Mail, MapPin, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Logo } from "./Logo";
 import {
@@ -37,8 +37,22 @@ export const Navbar = () => {
   }, []);
 
   return (
-    <header className="fixed top-0 z-50 w-full px-3 pt-3">
-      <div className={`mx-auto max-w-[1480px] rounded-full border transition-smooth ${scrolled || open ? "border-primary-foreground/10 bg-primary/88 shadow-elegant backdrop-blur-xl" : "border-primary-foreground/10 bg-primary-foreground/[0.035] backdrop-blur-md"}`}>
+    <header className="fixed top-0 z-50 w-full">
+      {/* Slim institutional top bar */}
+      <div className="hidden md:block bg-primary text-primary-foreground/70 border-b border-accent/15">
+        <div className="container flex h-9 items-center justify-between text-[11px] font-sans tracking-wider">
+          <div className="flex items-center gap-6">
+            <span className="flex items-center gap-2"><Mail className="h-3 w-3 text-accent" /> contato@sbharmonizacao.com.br</span>
+            <span className="hidden lg:flex items-center gap-2"><MapPin className="h-3 w-3 text-accent" /> São Paulo · Brasil</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <span className="uppercase tracking-[0.3em] text-accent/80 text-[10px]">Sociedade Brasileira de Harmonização</span>
+            <Instagram className="h-3.5 w-3.5 text-accent hover:text-primary-foreground transition-smooth cursor-pointer" />
+          </div>
+        </div>
+      </div>
+
+      <div className={`border-b transition-smooth ${scrolled || open ? "border-accent/20 bg-primary/95 shadow-elegant backdrop-blur-xl" : "border-transparent bg-primary/85 backdrop-blur-md"}`}>
         <div className="container flex h-20 items-center justify-between">
           <Logo variant="light" />
           <nav className="hidden lg:flex items-center gap-1">
@@ -47,8 +61,8 @@ export const Navbar = () => {
                 key={link.to}
                 to={link.to}
                 className={({ isActive }) =>
-                  `px-4 py-2 text-sm font-medium rounded-full transition-smooth hover:text-accent ${
-                    isActive ? "text-accent" : "text-primary-foreground/70"
+                  `px-3.5 py-2 text-[13px] font-sans font-medium tracking-wide transition-smooth hover:text-accent ${
+                    isActive ? "text-accent" : "text-primary-foreground/75"
                   }`
                 }
                 end={link.to === "/"}
@@ -57,7 +71,7 @@ export const Navbar = () => {
               </NavLink>
             ))}
             <DropdownMenu>
-              <DropdownMenuTrigger className="px-4 py-2 text-sm font-medium rounded-full text-primary-foreground/70 hover:text-accent transition-smooth flex items-center gap-1 outline-none">
+              <DropdownMenuTrigger className="px-3.5 py-2 text-[13px] font-sans font-medium tracking-wide text-primary-foreground/75 hover:text-accent transition-smooth flex items-center gap-1 outline-none">
                 Mais <ChevronDown className="h-4 w-4" />
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-48">
@@ -70,7 +84,7 @@ export const Navbar = () => {
             </DropdownMenu>
           </nav>
           <div className="hidden lg:block">
-            <Button asChild variant="hero" size="lg">
+            <Button asChild variant="gold" size="lg">
               <Link to="/seja-associado">Seja um Associado</Link>
             </Button>
           </div>
@@ -83,7 +97,7 @@ export const Navbar = () => {
           </button>
         </div>
         {open && (
-          <div className="lg:hidden border-t border-primary-foreground/10 bg-primary/96 animate-fade-in rounded-b-[2rem]">
+          <div className="lg:hidden border-t border-accent/20 bg-primary/98 animate-fade-in">
             <div className="container py-4 flex flex-col gap-1">
               {[...mainLinks, ...moreLinks].map((link) => (
                 <Link
@@ -97,7 +111,7 @@ export const Navbar = () => {
                   {link.label}
                 </Link>
               ))}
-              <Button asChild variant="hero" className="mt-3">
+              <Button asChild variant="gold" className="mt-3">
                 <Link to="/seja-associado" onClick={() => setOpen(false)}>
                   Seja um Associado
                 </Link>
