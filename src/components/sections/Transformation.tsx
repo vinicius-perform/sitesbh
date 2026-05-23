@@ -1,45 +1,37 @@
-import { ArrowRight } from "lucide-react";
+import { BodySymbol } from "@/components/brand/BodySymbol";
 
 export const Transformation = () => (
-  <section className="py-24 md:py-32 bg-mist text-secondary-foreground">
-    <div className="container">
-      <div className="max-w-3xl mb-16">
-        <p className="text-brand-feldgrau text-sm uppercase tracking-[0.3em] mb-3">A transformação</p>
-        <h2 className="font-serif text-4xl md:text-6xl text-secondary-foreground font-bold leading-tight">
-          De médico comum a referência nacional
-        </h2>
-        <p className="mt-5 text-secondary-foreground/65 text-lg max-w-2xl">
-          O caminho que nossos associados trilham — combinando ciência, prática avançada e reconhecimento.
-        </p>
-      </div>
-
-      <div className="grid md:grid-cols-2 gap-6 items-stretch">
-        <div className="rounded-[1.75rem] border border-secondary-foreground/10 bg-white/65 p-8 md:p-10 shadow-card-soft">
-          <p className="text-xs uppercase tracking-widest text-secondary-foreground/45 mb-4">Antes</p>
-          <h3 className="font-serif text-3xl text-secondary-foreground mb-6">Atuação isolada</h3>
-          <ul className="space-y-4 text-secondary-foreground/65">
-            <li>• Acesso limitado a protocolos atualizados</li>
-            <li>• Pouca visibilidade no mercado</li>
-            <li>• Insegurança jurídica e ética</li>
-            <li>• Sem rede de pares qualificados</li>
-          </ul>
+  <section className="relative py-28 md:py-40 bg-mist text-secondary-foreground overflow-hidden">
+    <BodySymbol className="absolute -right-20 top-1/2 -translate-y-1/2 h-[120%] w-auto text-accent/12 pointer-events-none" />
+    <div className="container relative">
+      <div className="grid lg:grid-cols-12 gap-16 items-start">
+        <div className="lg:col-span-5 lg:sticky lg:top-32">
+          <div className="flex items-center gap-4 mb-6">
+            <span className="gold-rule" />
+            <p className="text-secondary-foreground/55 text-[11px] uppercase tracking-[0.35em]">Conceito</p>
+          </div>
+          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+            Uma sociedade criada para fortalecer a <em className="not-italic text-brand-aqua">harmonização médica</em> no Brasil
+          </h2>
+          <p className="mt-8 text-secondary-foreground/70 text-lg leading-relaxed font-light max-w-md">
+            A SBH nasce com a ambição de elevar o padrão da harmonização médica nacional — defendendo a prática segura, ética e baseada em evidências, em um ambiente exclusivo de educação continuada e crescimento institucional.
+          </p>
         </div>
 
-        <div className="relative rounded-[1.75rem] bg-hero text-primary-foreground p-8 md:p-10 shadow-elegant overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,hsl(var(--luxury)/0.2),transparent_38%)]" />
-          <div className="relative absolute -top-4 -left-4 hidden md:flex h-12 w-12 rounded-full bg-gold items-center justify-center shadow-gold">
-            <ArrowRight className="h-5 w-5 text-accent-foreground" />
-          </div>
-          <div className="relative">
-          <p className="text-xs uppercase tracking-widest text-accent mb-4">Depois</p>
-          <h3 className="font-serif text-3xl mb-6">Médico de referência</h3>
-          <ul className="space-y-4 text-primary-foreground/80">
-            <li>✓ Protocolos científicos exclusivos</li>
-            <li>✓ Selo SBH de credibilidade</li>
-            <li>✓ Suporte jurídico e ético contínuo</li>
-            <li>✓ Networking nacional e internacional</li>
-          </ul>
-          </div>
+        <div className="lg:col-span-7 space-y-6">
+          {[
+            { n: "01", t: "Ciência aplicada", d: "Protocolos baseados em evidências e atualização constante sobre PMMA, bioestimuladores e harmonização avançada." },
+            { n: "02", t: "Ética e responsabilidade", d: "Defendemos a harmonização como ato exclusivamente médico, com transparência e segurança ao paciente." },
+            { n: "03", t: "Autoridade institucional", d: "Selo, certificação e reconhecimento que diferenciam sua atuação no mercado nacional." },
+          ].map((p) => (
+            <div key={p.n} className="group flex gap-8 p-8 md:p-10 rounded-sm bg-white/70 border border-secondary-foreground/10 hover:border-accent/50 hover:shadow-elegant transition-smooth">
+              <p className="font-serif text-3xl text-accent shrink-0 leading-none">{p.n}</p>
+              <div>
+                <h3 className="font-serif text-2xl md:text-3xl text-secondary-foreground mb-2 leading-tight">{p.t}</h3>
+                <p className="text-secondary-foreground/65 leading-relaxed font-light">{p.d}</p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </div>

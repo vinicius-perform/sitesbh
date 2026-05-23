@@ -11,40 +11,45 @@ const items = [
   { icon: Crown, title: "Eventos e Congressos", desc: "Encontros de alto nível, nacionais e internacionais." },
 ];
 
+import { BodySymbol } from "@/components/brand/BodySymbol";
+
 export const Club = () => (
-  <section className="py-24 md:py-32 bg-primary-soft text-primary-foreground relative overflow-hidden">
-    <div className="absolute inset-0 opacity-60 bg-[radial-gradient(circle_at_70%_30%,hsl(var(--luxury)/0.18),transparent_42%)]" />
-    <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--primary-foreground)/0.035)_1px,transparent_1px)] bg-[size:92px_92px]" />
+  <section className="py-28 md:py-40 bg-primary text-primary-foreground relative overflow-hidden">
+    <BodySymbol className="absolute -left-24 top-10 h-[140%] w-auto text-accent/8 pointer-events-none" />
+    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,hsl(var(--accent)/0.08),transparent_55%)]" />
     <div className="container relative">
-      <div className="text-center max-w-3xl mx-auto mb-16">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/40 bg-accent/10 text-accent text-xs uppercase tracking-[0.25em] mb-5">
-          <Crown className="h-3.5 w-3.5" /> Exclusivo para Associados
+      <div className="text-center max-w-3xl mx-auto mb-20">
+        <div className="flex items-center justify-center gap-4 mb-6">
+          <span className="gold-rule" />
+          <p className="text-accent/80 text-[11px] uppercase tracking-[0.35em]">Exclusivo para Associados</p>
+          <span className="gold-rule" />
         </div>
-        <h2 className="font-serif text-4xl md:text-6xl font-bold">
-          Clube de Benefícios <span className="text-accent">SBH</span>
+        <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Clube de Benefícios <em className="not-italic text-accent">SBH</em>
         </h2>
-        <p className="mt-5 text-primary-foreground/75 text-lg">
-          Um ecossistema premium que fortalece sua carreira médica e amplia oportunidades de crescimento.
+        <p className="mt-6 text-primary-foreground/72 text-lg font-light leading-relaxed">
+          Um ecossistema exclusivo para ampliar conhecimento, networking e oportunidades profissionais.
         </p>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-accent/15 border border-accent/15">
         {items.map((item) => (
           <div
             key={item.title}
-            className="group rounded-[1.5rem] border border-primary-foreground/10 bg-primary-foreground/[0.055] backdrop-blur-xl p-7 hover:border-luxury/50 hover:bg-primary-foreground/10 hover:-translate-y-2 transition-smooth shadow-card-soft"
+            className="group relative bg-primary p-10 hover:bg-primary-soft transition-smooth"
           >
-            <div className="h-12 w-12 rounded-2xl bg-gold flex items-center justify-center mb-5 group-hover:scale-110 transition-smooth shadow-gold">
-              <item.icon className="h-6 w-6 text-luxury-foreground" />
+            <div className="flex items-center justify-center h-14 w-14 mb-8 border border-accent/50 rounded-full group-hover:bg-accent transition-smooth">
+              <item.icon className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-smooth" strokeWidth={1.4} />
             </div>
-            <h3 className="font-serif text-2xl mb-2">{item.title}</h3>
-            <p className="text-primary-foreground/70 text-sm leading-relaxed">{item.desc}</p>
+            <h3 className="font-serif text-2xl mb-3 leading-tight">{item.title}</h3>
+            <p className="text-primary-foreground/68 text-[15px] leading-relaxed font-light">{item.desc}</p>
+            <div className="absolute bottom-0 left-0 h-px w-0 bg-accent group-hover:w-full transition-all duration-500" />
           </div>
         ))}
       </div>
 
-      <div className="mt-14 text-center">
-        <Button asChild variant="hero" size="xl">
+      <div className="mt-16 text-center">
+        <Button asChild variant="gold" size="xl">
           <Link to="/seja-associado">Entrar para o Clube</Link>
         </Button>
       </div>

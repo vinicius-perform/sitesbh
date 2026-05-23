@@ -10,31 +10,34 @@ const benefits = [
 ];
 
 export const Benefits = () => (
-  <section className="py-24 md:py-32 bg-mist text-secondary-foreground">
+  <section className="py-28 md:py-36 bg-mist text-secondary-foreground">
     <div className="container">
-      <div className="text-center max-w-3xl mx-auto mb-16">
-        <p className="text-brand-feldgrau text-sm uppercase tracking-[0.3em] mb-3">Por que a SBH</p>
-        <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight text-secondary-foreground">
-          Tudo que você precisa para crescer com autoridade
+      <div className="text-center max-w-3xl mx-auto mb-20">
+        <div className="flex items-center justify-center gap-4 mb-6">
+          <span className="gold-rule" />
+          <p className="text-secondary-foreground/55 text-[11px] uppercase tracking-[0.35em]">Por que a SBH</p>
+          <span className="gold-rule" />
+        </div>
+        <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-secondary-foreground">
+          Por que fazer parte da comunidade <em className="not-italic text-brand-aqua">SBH</em>?
         </h2>
-        <p className="mt-5 text-secondary-foreground/65 text-lg">
-          Recursos exclusivos, networking qualificado e suporte completo para sua jornada médica.
+        <p className="mt-6 text-secondary-foreground/65 text-lg font-light leading-relaxed">
+          Recursos exclusivos, networking qualificado e suporte institucional para a sua jornada médica.
         </p>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {benefits.map((b, i) => (
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-secondary-foreground/10 border border-secondary-foreground/10">
+        {benefits.map((b) => (
           <div
             key={b.title}
-            className="group relative rounded-[1.5rem] border border-secondary-foreground/10 bg-white/70 p-8 shadow-card-soft hover:shadow-elegant hover:-translate-y-2 transition-smooth overflow-hidden"
-            style={{ animationDelay: `${i * 80}ms` }}
+            className="group relative bg-mist p-10 hover:bg-white transition-smooth"
           >
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,hsl(var(--luxury)/0.12),transparent_35%)] opacity-0 group-hover:opacity-100 transition-smooth" />
-            <div className="relative h-14 w-14 rounded-2xl bg-secondary-foreground/[0.06] group-hover:bg-gold flex items-center justify-center mb-6 transition-smooth">
-              <b.icon className="h-7 w-7 text-brand-aqua group-hover:text-luxury-foreground transition-smooth" />
+            <div className="flex items-center justify-center h-14 w-14 mb-8 border border-accent/40 rounded-full group-hover:bg-accent transition-smooth">
+              <b.icon className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-smooth" strokeWidth={1.4} />
             </div>
-            <h3 className="relative font-serif text-2xl text-secondary-foreground mb-3">{b.title}</h3>
-            <p className="relative text-secondary-foreground/65 leading-relaxed">{b.desc}</p>
+            <h3 className="font-serif text-2xl text-secondary-foreground mb-3 leading-tight">{b.title}</h3>
+            <p className="text-secondary-foreground/65 leading-relaxed font-light">{b.desc}</p>
+            <div className="absolute bottom-0 left-0 h-px w-0 bg-accent group-hover:w-full transition-all duration-500" />
           </div>
         ))}
       </div>
