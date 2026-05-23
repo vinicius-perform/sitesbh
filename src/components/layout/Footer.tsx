@@ -2,13 +2,16 @@ import { Link } from "react-router-dom";
 import { Mail, MapPin, Instagram, Linkedin, Facebook } from "lucide-react";
 import { Logo } from "./Logo";
 
-import { BodySymbol } from "@/components/brand/BodySymbol";
-
 export const Footer = () => {
   return (
     <footer className="relative bg-primary text-primary-foreground border-t border-accent/20 overflow-hidden">
-      <BodySymbol className="absolute -right-16 -top-8 h-[140%] w-auto text-accent/8 pointer-events-none" />
-      <div className="container py-20 md:py-24 relative">
+      {/* Texture Grain */}
+      <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.04%22/%3E%3C/svg%3E')] mix-blend-overlay pointer-events-none" />
+      
+      {/* Top glow */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[400px] bg-[radial-gradient(ellipse_at_top,hsl(var(--brand-aqua)/0.15),transparent_70%)] pointer-events-none blur-3xl" />
+      
+      <div className="container py-20 md:py-24 relative z-10">
         <div className="grid gap-12 md:grid-cols-4">
           <div className="space-y-4">
             <div className="[&_a]:text-primary-foreground">

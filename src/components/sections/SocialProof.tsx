@@ -6,7 +6,7 @@ const stats = [
 ];
 
 export const SocialProof = () => (
-  <section className="relative bg-background text-primary-foreground border-y border-accent/15">
+  <section className="relative -mt-16 z-20 bg-primary/30 backdrop-blur-xl text-primary-foreground border-y border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.1)]">
     <div className="container">
       <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-accent/15 py-14 md:py-16">
         {stats.map((s) => (

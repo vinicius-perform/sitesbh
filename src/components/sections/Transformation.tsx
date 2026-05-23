@@ -1,9 +1,13 @@
-import { BodySymbol } from "@/components/brand/BodySymbol";
-
 export const Transformation = () => (
   <section className="relative py-28 md:py-40 bg-mist text-secondary-foreground overflow-hidden">
-    <BodySymbol className="absolute -right-20 top-1/2 -translate-y-1/2 h-[120%] w-auto text-accent/12 pointer-events-none" />
-    <div className="container relative">
+    {/* Light Texture Grain */}
+    <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.03%22/%3E%3C/svg%3E')] mix-blend-multiply pointer-events-none" />
+    
+    {/* Subtle Champagne & Green Nuance Glows */}
+    <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[radial-gradient(ellipse_at_top_right,hsl(var(--accent-soft)/0.4),transparent_60%)] pointer-events-none blur-3xl" />
+    <div className="absolute bottom-0 left-0 w-[800px] h-[800px] bg-[radial-gradient(ellipse_at_bottom_left,hsl(var(--brand-feldgrau)/0.04),transparent_60%)] pointer-events-none blur-3xl" />
+
+    <div className="container relative z-10">
       <div className="grid lg:grid-cols-12 gap-16 items-start">
         <div className="lg:col-span-5 lg:sticky lg:top-32">
           <div className="flex items-center gap-4 mb-6">

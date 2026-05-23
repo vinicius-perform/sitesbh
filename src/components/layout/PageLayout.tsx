@@ -10,8 +10,6 @@ export const PageLayout = ({ children }: { children: ReactNode }) => (
   </div>
 );
 
-import { BodySymbol } from "@/components/brand/BodySymbol";
-
 export const PageHeader = ({
   eyebrow,
   title,
@@ -21,10 +19,15 @@ export const PageHeader = ({
   title: string;
   description?: string;
 }) => (
-  <section className="bg-hero text-primary-foreground py-28 md:py-40 relative overflow-hidden border-b border-accent/15">
-    <BodySymbol className="absolute right-[5%] top-1/2 -translate-y-1/2 h-[120%] w-auto text-accent/12 pointer-events-none hidden md:block" />
+  <section className="bg-hero text-primary-foreground py-28 md:py-40 relative overflow-hidden border-b border-accent/15 shadow-[inset_0_0_100px_rgba(0,0,0,0.5)]">
+    {/* Texture Grain */}
+    <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.04%22/%3E%3C/svg%3E')] mix-blend-overlay pointer-events-none" />
+    
+    {/* Glow */}
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,hsl(var(--brand-aqua)/0.15),transparent_65%)] pointer-events-none blur-3xl" />
+
     <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/35 to-transparent" />
-    <div className="container relative">
+    <div className="container relative z-10">
       {eyebrow && (
         <div className="flex items-center gap-4 mb-6 animate-fade-in">
           <span className="gold-rule" />

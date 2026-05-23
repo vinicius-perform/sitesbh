@@ -9,8 +9,14 @@ const events = [
 ];
 
 export const Events = () => (
-  <section className="py-28 md:py-36 bg-mist text-secondary-foreground">
-    <div className="container">
+  <section className="relative py-28 md:py-36 bg-mist text-secondary-foreground overflow-hidden">
+    {/* Light Texture Grain */}
+    <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.03%22/%3E%3C/svg%3E')] mix-blend-multiply pointer-events-none" />
+    
+    <div className="absolute -top-40 -right-40 w-[600px] h-[600px] bg-[radial-gradient(circle_at_center,hsl(var(--accent-soft)/0.4),transparent_70%)] pointer-events-none blur-3xl" />
+    <div className="absolute -bottom-40 -left-40 w-[600px] h-[600px] bg-[radial-gradient(circle_at_center,hsl(var(--brand-feldgrau)/0.04),transparent_70%)] pointer-events-none blur-3xl" />
+
+    <div className="container relative z-10">
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
         <div className="max-w-2xl">
           <div className="flex items-center gap-4 mb-5">

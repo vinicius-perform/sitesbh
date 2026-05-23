@@ -39,7 +39,7 @@ export const Navbar = () => {
   return (
     <header className="fixed top-0 z-50 w-full">
       {/* Slim institutional top bar */}
-      <div className="hidden md:block bg-primary text-primary-foreground/70 border-b border-accent/15">
+      <div className="hidden md:block bg-primary/40 backdrop-blur-md text-primary-foreground/70 border-b border-white/5">
         <div className="container flex h-9 items-center justify-between text-[11px] font-sans tracking-wider">
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-2"><Mail className="h-3 w-3 text-accent" /> contato@sbharmonizacao.com.br</span>
@@ -52,7 +52,7 @@ export const Navbar = () => {
         </div>
       </div>
 
-      <div className={`border-b transition-smooth ${scrolled || open ? "border-accent/20 bg-primary/95 shadow-elegant backdrop-blur-xl" : "border-transparent bg-primary/85 backdrop-blur-md"}`}>
+      <div className={`border-b transition-smooth ${scrolled || open ? "border-white/10 bg-primary/40 shadow-elegant backdrop-blur-xl" : "border-white/5 bg-primary/20 backdrop-blur-md"}`}>
         <div className="container flex h-20 items-center justify-between">
           <Logo variant="light" />
           <nav className="hidden lg:flex items-center gap-1">

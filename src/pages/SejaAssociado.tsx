@@ -55,30 +55,30 @@ const SejaAssociado = () => {
             <div className="grid sm:grid-cols-2 gap-4">
               <div>
                 <Label htmlFor="name">Nome completo</Label>
-                <Input id="name" required />
+                <Input id="name" required className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent" />
               </div>
               <div>
                 <Label htmlFor="crm">CRM</Label>
-                <Input id="crm" required />
+                <Input id="crm" required className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent" />
               </div>
             </div>
             <div>
               <Label htmlFor="email">E-mail profissional</Label>
-              <Input id="email" type="email" required />
+              <Input id="email" type="email" required className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent" />
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               <div>
                 <Label htmlFor="phone">Telefone</Label>
-                <Input id="phone" required />
+                <Input id="phone" required className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent" />
               </div>
               <div>
                 <Label htmlFor="city">Cidade / UF</Label>
-                <Input id="city" required />
+                <Input id="city" required className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent" />
               </div>
             </div>
             <div>
               <Label htmlFor="msg">Conte-nos sobre sua atuação</Label>
-              <Textarea id="msg" rows={4} />
+              <Textarea id="msg" rows={4} className="bg-white border-primary/15 text-secondary-foreground shadow-sm focus-visible:ring-accent resize-none" />
             </div>
             <Button type="submit" variant="gold" size="lg" className="w-full">
               Enviar solicitação

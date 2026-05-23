@@ -1,13 +1,11 @@
 import { Link } from "react-router-dom";
-import logoGreen from "@/assets/sbh-logo-green.png";
-import logoWhite from "@/assets/sbh-logo-white.png";
+import logo from "@/assets/Logo-sbh.png";
 
 export const Logo = ({ variant = "dark" }: { variant?: "dark" | "light" }) => {
-  const isLight = variant === "light";
   return (
     <Link to="/" className="flex items-center gap-3 group" aria-label="SBH — Sociedade Brasileira de Harmonização">
       <img
-        src={isLight ? logoWhite : logoGreen}
+        src={logo}
         alt="SBH"
         width={160}
         height={48}

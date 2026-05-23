@@ -29,16 +29,16 @@ const EncontreMedico = () => {
       <section className="py-16 bg-mist text-secondary-foreground">
         <div className="container">
           <div className="max-w-2xl mx-auto mb-12 flex gap-3">
-            <div className="relative flex-1">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+            <div className="relative flex-1 shadow-sm rounded-md">
+              <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-primary/40" />
               <Input
                 placeholder="Buscar por nome, cidade ou especialidade…"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                className="pl-10 h-12"
+                className="pl-12 h-14 bg-white border-primary/15 text-secondary-foreground placeholder:text-secondary-foreground/40 focus-visible:ring-accent"
               />
             </div>
-            <Button variant="default" size="lg">Buscar</Button>
+            <Button variant="gold" size="lg" className="h-14 px-8 shadow-sm text-[13px] tracking-wide">Buscar</Button>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -58,7 +58,7 @@ const EncontreMedico = () => {
                   <p className="flex items-center gap-2"><MapPin className="h-4 w-4" /> {d.city}</p>
                   <p>{d.spec}</p>
                 </div>
-                <Button variant="outline" className="w-full mt-5">Ver perfil</Button>
+                <Button variant="outline" className="w-full mt-5 bg-white hover:bg-accent/5 hover:text-primary hover:border-accent/30 border-primary/15 text-primary shadow-sm transition-all">Ver perfil</Button>
               </div>
             ))}
           </div>

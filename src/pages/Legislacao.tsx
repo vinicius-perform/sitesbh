@@ -67,7 +67,7 @@ const Legislacao = () => (
                 <AccordionTrigger className="text-left font-medium text-secondary-foreground hover:no-underline">
                   {f.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground">{f.a}</AccordionContent>
+                <AccordionContent className="text-secondary-foreground/80 leading-relaxed pb-4 pt-1">{f.a}</AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>

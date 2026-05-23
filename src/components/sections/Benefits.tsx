@@ -10,8 +10,15 @@ const benefits = [
 ];
 
 export const Benefits = () => (
-  <section className="py-28 md:py-36 bg-mist text-secondary-foreground">
-    <div className="container">
+  <section className="relative py-28 md:py-36 bg-mist text-secondary-foreground overflow-hidden">
+    {/* Light Texture Grain */}
+    <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.03%22/%3E%3C/svg%3E')] mix-blend-multiply pointer-events-none" />
+    
+    {/* Subtle Ambient Shadow and Glow */}
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,hsl(var(--accent-soft)/0.3),transparent_70%)] pointer-events-none blur-3xl" />
+    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-5xl h-full bg-[radial-gradient(ellipse_at_center,hsl(var(--brand-mist)),transparent_60%)] pointer-events-none" />
+
+    <div className="container relative z-10">
       <div className="text-center max-w-3xl mx-auto mb-20">
         <div className="flex items-center justify-center gap-4 mb-6">
           <span className="gold-rule" />

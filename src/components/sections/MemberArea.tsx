@@ -11,9 +11,15 @@ const features = [
 
 export const MemberArea = () => (
   <section className="py-24 md:py-32 bg-mist text-secondary-foreground relative overflow-hidden">
-    <div className="absolute inset-0 opacity-80 bg-[radial-gradient(circle_at_20%_30%,hsl(var(--accent)/0.35),transparent_45%)]" />
+    {/* Light Texture Grain */}
+    <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.03%22/%3E%3C/svg%3E')] mix-blend-multiply pointer-events-none" />
+    
+    <div className="absolute inset-0 opacity-80 bg-[radial-gradient(circle_at_20%_30%,hsl(var(--accent-soft)/0.6),transparent_60%)] pointer-events-none blur-3xl" />
+    
+    {/* Ambient Shadow behind Mockup */}
+    <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[800px] h-[800px] bg-[radial-gradient(circle_at_center,hsl(var(--brand-feldgrau)/0.05),transparent_60%)] pointer-events-none blur-3xl" />
 
-    <div className="container relative grid lg:grid-cols-2 gap-16 items-center">
+    <div className="container relative grid lg:grid-cols-2 gap-16 items-center z-10">
       <div className="space-y-7">
         <div className="flex items-center gap-4">
           <span className="gold-rule" />
@@ -49,7 +55,7 @@ export const MemberArea = () => (
               Acessar Área Restrita <ArrowRight className="h-4 w-4" />
             </a>
           </Button>
-          <Button asChild variant="outline" size="xl">
+          <Button asChild variant="outline" size="xl" className="bg-white hover:bg-white/90 shadow-sm border-primary/10">
             <a href="/seja-associado">Quero me associar</a>
           </Button>
         </div>
