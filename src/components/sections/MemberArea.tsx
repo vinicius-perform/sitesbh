@@ -13,16 +13,17 @@ export const MemberArea = () => (
   <section className="py-24 md:py-32 bg-mist text-secondary-foreground relative overflow-hidden">
     <div className="absolute inset-0 opacity-80 bg-[radial-gradient(circle_at_20%_30%,hsl(var(--accent)/0.35),transparent_45%)]" />
 
-    <div className="container relative grid lg:grid-cols-2 gap-14 items-center">
+    <div className="container relative grid lg:grid-cols-2 gap-16 items-center">
       <div className="space-y-7">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-secondary-foreground/10 bg-white/50 text-secondary-foreground text-xs uppercase tracking-[0.25em]">
-          <Lock className="h-3.5 w-3.5" /> Área de Membros SBH
+        <div className="flex items-center gap-4">
+          <span className="gold-rule" />
+          <p className="text-secondary-foreground/55 text-[11px] uppercase tracking-[0.35em] inline-flex items-center gap-2"><Lock className="h-3 w-3 text-accent" /> Área de Membros SBH</p>
         </div>
-        <h2 className="font-serif text-4xl md:text-6xl font-bold leading-tight">
-          Acesso premium às <span className="text-brand-aqua">técnicas médicas</span> mais avançadas
+        <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Uma área <em className="not-italic text-brand-aqua">exclusiva</em> para associados SBH
         </h2>
-        <p className="text-lg text-secondary-foreground/70 leading-relaxed max-w-xl">
-          Uma plataforma exclusiva com lives semanais, aulas inéditas e uma biblioteca em constante expansão. Conecte-se com referências da harmonização e acelere sua evolução profissional.
+        <p className="text-lg text-secondary-foreground/70 leading-relaxed max-w-xl font-light">
+          Acesse conteúdos, aulas, eventos, atualizações e materiais técnicos em um ambiente reservado para membros.
         </p>
 
         <div className="grid sm:grid-cols-2 gap-4 pt-2">
@@ -43,9 +44,9 @@ export const MemberArea = () => (
         </div>
 
         <div className="flex flex-col sm:flex-row gap-4 pt-4">
-          <Button asChild variant="hero" size="xl">
+          <Button asChild variant="gold" size="xl">
             <a href="https://membros.sbharmonizacao.com.br/" target="_blank" rel="noopener noreferrer">
-              Acessar Área de Membros <ArrowRight className="h-4 w-4" />
+              Acessar Área Restrita <ArrowRight className="h-4 w-4" />
             </a>
           </Button>
           <Button asChild variant="outlineLight" size="xl">
