@@ -6,13 +6,13 @@ const stats = [
 ];
 
 export const SocialProof = () => (
-  <section className="relative bg-background text-primary-foreground">
-    <div className="container pb-10">
-      <div className="-mt-8 relative z-10 grid grid-cols-2 md:grid-cols-4 gap-px overflow-hidden rounded-[1.5rem] border border-primary-foreground/10 bg-primary-foreground/10 shadow-elegant">
+  <section className="relative bg-background text-primary-foreground border-y border-accent/15">
+    <div className="container">
+      <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-accent/15 py-14 md:py-16">
         {stats.map((s) => (
-          <div key={s.label} className="text-center bg-primary-soft/95 px-5 py-8 md:py-10">
-            <p className="font-serif text-4xl md:text-5xl text-accent font-bold">{s.value}</p>
-            <p className="mt-2 text-sm text-primary-foreground/65">{s.label}</p>
+          <div key={s.label} className="text-center px-5">
+            <p className="font-serif text-5xl md:text-6xl text-accent font-normal tracking-tight">{s.value}</p>
+            <p className="mt-3 text-[11px] uppercase tracking-[0.3em] text-primary-foreground/55 font-sans">{s.label}</p>
           </div>
         ))}
       </div>
