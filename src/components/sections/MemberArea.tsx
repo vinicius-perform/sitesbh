@@ -49,7 +49,7 @@ export const MemberArea = () => (
               Acessar Área Restrita <ArrowRight className="h-4 w-4" />
             </a>
           </Button>
-          <Button asChild variant="outlineLight" size="xl">
+          <Button asChild variant="outline" size="xl">
             <a href="/seja-associado">Quero me associar</a>
           </Button>
         </div>
