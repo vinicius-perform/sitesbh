@@ -5,7 +5,7 @@ import { BodySymbol } from "@/components/brand/BodySymbol";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-[calc(100vh-92px)] bg-hero text-primary-foreground overflow-hidden -mt-[92px] pt-[92px]">
+    <section className="relative min-h-[88vh] bg-hero text-primary-foreground overflow-hidden -mt-[116px] md:-mt-[125px] pt-[116px] md:pt-[125px]">
       {/* Subtle architectural depth — faint vertical light */}
       <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[1200px] bg-[radial-gradient(ellipse_at_center,hsl(var(--accent)/0.07),transparent_60%)] pointer-events-none" />
       {/* Gold hairlines */}
