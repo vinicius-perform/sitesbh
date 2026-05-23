@@ -80,7 +80,7 @@ const SejaAssociado = () => {
               <Label htmlFor="msg">Conte-nos sobre sua atuação</Label>
               <Textarea id="msg" rows={4} />
             </div>
-            <Button type="submit" variant="hero" size="lg" className="w-full">
+            <Button type="submit" variant="gold" size="lg" className="w-full">
               Enviar solicitação
             </Button>
           </form>
